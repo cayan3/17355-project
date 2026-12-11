@@ -1,0 +1,3921 @@
+{
+ "game": "Hades II",
+ "steam_build": "24556151",
+ "scripts_dir": "Content/Scripts",
+ "files": [
+  {
+   "file": "AchievementData.lua",
+   "sha256": "5b0bb732a8a961b45d284ff2b0a25bbbff820feb59ef5ae3a194eb93015f2c68",
+   "lines": 723,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "AchievementLogic.lua",
+   "sha256": "057e0bd8b4f7d7270740ec8c7470c6b5dcbe2d232c6bc7789a4d018ad6516529",
+   "lines": 56,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "AllyData.lua",
+   "sha256": "ad323fcb4ad32801dfc07350e523e334660f5bd181c5d4fc08bc85e6f8989c76",
+   "lines": 197,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "AmmoLogic.lua",
+   "sha256": "83a0aac5c994afe9b338ee9fb5d876436996a7dcf63640a7f11ef2ff90a7482b",
+   "lines": 65,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "AudioData.lua",
+   "sha256": "f99b4d9598e6be466eadbb1cd05d44edaae34c158d1f547ca2f01a368fc5a7ab",
+   "lines": 15385,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "AudioLogic.lua",
+   "sha256": "24f1a827d15310fddb8bf551fde255537bd7d42242c1d094bb0931189b56a62b",
+   "lines": 1369,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "AudioPresentation.lua",
+   "sha256": "b68bfe5950a7a528a185b8159a411f52dcca8d3c6ef1998b4d70b6b68746d095",
+   "lines": 81,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "BadgeData.lua",
+   "sha256": "540387223e2dddb546c237784651a56939e02f2e0babfa6ceac59ea42cb4b664",
+   "lines": 584,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "BadgeLogic.lua",
+   "sha256": "c4ca8c49efe883c7b2da487f54966c75142cc97e7335821816f7cd0a6422c484",
+   "lines": 66,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "BadgePresentation.lua",
+   "sha256": "7cd7b426e5b2eaed981ec304a3c162a5f5c35bc98444357b8f12d0b4137ce385",
+   "lines": 102,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "BiomeMapPresentation.lua",
+   "sha256": "6cfd39a60181ecef3fb19c700246166ae8c40ee2494eeee636cd5611a657d6e2",
+   "lines": 520,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "BiomeStateData.lua",
+   "sha256": "616347a28f8bdfe8a15a52ac2810e96196ef3df9cba65aa3ddad33dc0fd7ed50",
+   "lines": 99,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "BiomeStateLogic.lua",
+   "sha256": "14def8a4899b9dff93c35d75151bdc7013da0bc7745fb216397652cabfcfdb8e",
+   "lines": 101,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "BiomeStatePresentation.lua",
+   "sha256": "e676d30d31d8a7920138f0ff8d63385e8e1aaf7521c8e8098c6bbb2001b5fef5",
+   "lines": 49,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "BoonInfoData.lua",
+   "sha256": "0d710ca75b3fa1a38bee3c279ff6a7d88025de2ba17ec4bcda6d1a44edde2a1e",
+   "lines": 378,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "BoonInfoLogic.lua",
+   "sha256": "8c15dee531e00ae64c4643e094698b5d89d6eab53c29fd22fd782c8b72e1397e",
+   "lines": 856,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "BountyData.lua",
+   "sha256": "fab4e166a8085b043fbf93d921efe4b9244316cd41c808781785968e9953cd81",
+   "lines": 9095,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "BountyLogic.lua",
+   "sha256": "ce7b7a9dd00f829995f6a4dad245d0d9d7a8a914adaf766fb048506243d508d2",
+   "lines": 807,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "BountyPresentation.lua",
+   "sha256": "2cfc5d6b534ad630e10e1e574eef59a4e1de655170d60eef30a777bbfe42436a",
+   "lines": 152,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "CodexData.lua",
+   "sha256": "7cfb3786acf57f1f56ea15be6b7c60a9f1051bc7419c7965c1a574906f25b04c",
+   "lines": 3840,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "CodexLogic.lua",
+   "sha256": "5a17e07d3716a09896646e812a18572476930a0dba171f0193a627844acfd7e8",
+   "lines": 1151,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "CodexPresentation.lua",
+   "sha256": "a98d5090a1edaf8af6e319a140b54a9b4a1e2e1a3b76410262701fc7d84c323a",
+   "lines": 151,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ColorData.lua",
+   "sha256": "5d6d63f5c7ebe6b9cddec1f037907de44329bbed37d83cc4a25dfcaaaea4077f",
+   "lines": 356,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "CombatLogic.lua",
+   "sha256": "7943650ee3cb38527a72ba616ce751ee0f033643eb10b8a07bf85b35c892962b",
+   "lines": 5310,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "CombatPresentation.lua",
+   "sha256": "dcba772b60f58be2941d9b26a6efbee471e9b8f7503e4c57688da6c621e64f60",
+   "lines": 4953,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ConsumableData.lua",
+   "sha256": "798e4527a7d0256628e2b2f2b954cb13de0c6b10d7a1163edbd35cf63878f64c",
+   "lines": 2200,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "CosmeticsData.lua",
+   "sha256": "430cf4f1b3aa74bef08046805d5f114e510a3a45dc93d7c768850314eb3a37a7",
+   "lines": 7407,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "CosmeticsLogic.lua",
+   "sha256": "b148dcc685c5eddcf284149fa739fef0802196d6668d0f3730b2f6759c0a5e57",
+   "lines": 647,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "CosmeticsPresentation.lua",
+   "sha256": "94ab8618bc4560599d56f8fb11f2c9e405c61d7ba309d0720fd8bf5285870831",
+   "lines": 146,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "CostumeData.lua",
+   "sha256": "33c4d2a99e4e8f3dfaa1860e33e563bff91874284054abb5c9a921dd0aba64a9",
+   "lines": 7,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "CostumeLogic.lua",
+   "sha256": "13bc6918e904db86c9da5072c69d02fd76e3f583e3e3688231fae7c86f847c40",
+   "lines": 226,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "CostumePresentation.lua",
+   "sha256": "2a526e0ec0f2a867a092b9f7c633c9a23028461cfccee48a84bad60a92d30321",
+   "lines": 21,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "CreditsData.lua",
+   "sha256": "cac3d7ae6618ef92584f1d4a5a4fb29d1c85d64d5be142b137004d72a0091028",
+   "lines": 1076,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "DeathLoopData.lua",
+   "sha256": "682be85f426507ad3bba35772fba285b3397fd05544c6bd7caedc3f5fc4aec87",
+   "lines": 12828,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "DeathLoopLogic.lua",
+   "sha256": "fa778f056d53890439555846b1c8632e1ce4eeb3b489e118bc2b94bd8f8b4838",
+   "lines": 785,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "Debug.lua",
+   "sha256": "9ec45ca4c629cdb7499f3446a4beefed495fda2469e1cf7a6309ebb78c3dac26",
+   "lines": 1963,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "DebugData.lua",
+   "sha256": "3c2a68a867b6d4053f32df4e3b05a8e1c425b479f6e1e443333bf7ef703511f3",
+   "lines": 497,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "DreamRunLogic.lua",
+   "sha256": "9ef8f27cd8c3d6dc29c2b8f710395776bf600ea13e9c5c08e620dd83ed1e37da",
+   "lines": 110,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "DreamRunPresentation.lua",
+   "sha256": "a66d40ed4865995d5fa846285c61b5b57ddca6f7c020ac406e3549a08a1dd118",
+   "lines": 344,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EffectData.lua",
+   "sha256": "614b9893de2e9b4fc3cdf75edac64e7d6a364c42507f1bc9255f2b8cd66f399f",
+   "lines": 2012,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EffectLogic.lua",
+   "sha256": "0890d2e21b48df9f114a114b287a982aee1761b0f8a5f601ef7d186e60493c5e",
+   "lines": 1474,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EffectPresentation.lua",
+   "sha256": "96f7505296f5aad2960ac4c542187458af280a57fd33b95594bea45231ea8f02",
+   "lines": 261,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ElementalPromptScreenData.lua",
+   "sha256": "a148a5cdf3c0ae1a2c9a1d57addb95654dcb0531865542d933d9b9e0b5e3409b",
+   "lines": 99,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ElementalPromptScreenLogic.lua",
+   "sha256": "75bb117e5215ad34d068c48c28645da381a819c1f943d888830e7f4e2e9079aa",
+   "lines": 33,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterData.lua",
+   "sha256": "a6599cd41a29370bffc10a943e3af7274130e5138b206f8235d03fc090e1b41d",
+   "lines": 1122,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterData_Arachne.lua",
+   "sha256": "d50519ff70e99798e4640fb3e260309012c54f93f13cf8239c342a86bd8ea4c6",
+   "lines": 257,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterData_Artemis.lua",
+   "sha256": "c3cdf03cf72454367bd47a80d4b2c6e3e331f5dcfcc02fa801f4f525ee418393",
+   "lines": 214,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterData_Athena.lua",
+   "sha256": "d37534ffea42d97147f3352de915746456100a1c9f09e31c63f20f612531138b",
+   "lines": 123,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterData_Boss.lua",
+   "sha256": "4c1dc17090bc8330e6a85c651b87aef410c8c39e5321cc32c2277297bf548ffc",
+   "lines": 1602,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterData_Challenge.lua",
+   "sha256": "5eecf298c1d3848f593effeefaa340b95705e2dd98695c0080e8190eb1a96f12",
+   "lines": 540,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterData_Devotion.lua",
+   "sha256": "ed5d7f9a8879fa21c92c379ab4a131bcea2ca42cdb9f675a17a12452fbaacc0a",
+   "lines": 236,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterData_Generated.lua",
+   "sha256": "18865d8d04025a089a8deed9c5b798cedd8953a8857b25ed54c5d7d3226bfe5b",
+   "lines": 1426,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterData_Heracles.lua",
+   "sha256": "2aec69228ad3299c8e1ca82e6f5169ba34097af5c844560a2c6e79a423252777",
+   "lines": 228,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterData_Icarus.lua",
+   "sha256": "d78d1643d0ea6099801ce95f7fc8fb1b8591634916a9771d784d84f04f619090",
+   "lines": 198,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterData_Intro.lua",
+   "sha256": "40533aeeb6ff8e23cf2da6ec08d33382cfe692ea8617ece9534f500c4477aec4",
+   "lines": 1473,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterData_MiniBoss.lua",
+   "sha256": "c8c533a424898165058a5672b6a6f0b8814c67f2548682b404b449ba6750bc77",
+   "lines": 1111,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterData_Nemesis.lua",
+   "sha256": "34c233dbb1e08a07e99a63bd2f327e47ddb4e2ebf038b45d058f0b76f4988d55",
+   "lines": 254,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterData_Opening.lua",
+   "sha256": "e125509daabc2a2acc8a8baa5424900efe821e910ad791cbb3fd5a09d7cd9f71",
+   "lines": 2980,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterData_Story.lua",
+   "sha256": "44f58eff3fe3d68129ea103fb915bb2417f2c498579db3440512f85938ecacfa",
+   "lines": 2731,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterData_Test.lua",
+   "sha256": "768a751187f340fc29ad1862bef4bf7e85e91e011947c5f768aaee1ec8bd162f",
+   "lines": 73,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterData_TimeChallenge.lua",
+   "sha256": "fc04db104cebb08d4b8c402e1934ed6d108f21b85e9eb478b6d6bbc497c14ef1",
+   "lines": 124,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterData_Unique.lua",
+   "sha256": "23d94cb89f4efc01495832ddbca3f01cd50990b51f04c4ab9d800e7a380f3949",
+   "lines": 309,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterLogic.lua",
+   "sha256": "d8f311c081b4f02a893c70441f89c53a26198852df1a915f97b7c835f4072223",
+   "lines": 3007,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterPresentation.lua",
+   "sha256": "bb0faaa7b4c37799d2c81066d474117f969345ec271ef80267b6ec37f0040a5a",
+   "lines": 1997,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EncounterSets.lua",
+   "sha256": "3f8f3bcb59fe0c8205cafaf7df28be168d412b7a3dc5b4256b2b8f7387dfc362",
+   "lines": 789,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyAILogic.lua",
+   "sha256": "7c663499a13fd3531e751ec4f61fb47d719a8a0569cfbd7b90a9d70bf1ad2647",
+   "lines": 6874,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData.lua",
+   "sha256": "4db89a9f4f6bbcc1d1202c9cf9e8c68a44066cadbaa3df2c93cf83081a17fd5c",
+   "lines": 1730,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_AutomatonBeamer.lua",
+   "sha256": "1dc1827a35a5cf88b397298f3fed3e60a7c4ed496a0b8e947dc2d7ddfcc4ea82",
+   "lines": 150,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_AutomatonEnforcer.lua",
+   "sha256": "e70d7edc4d2bf852c2f010383b4a9d5c57fd31af9b4f5360e42e0b818dc8b3a1",
+   "lines": 167,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_BloodlessGrenadier.lua",
+   "sha256": "0bbfeceec58764d54cfcc30c5c1d3730f1f1dfbb7a93136d8ebcb433f5b8c7ad",
+   "lines": 204,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_BloodlessNaked.lua",
+   "sha256": "f5e968f91df11810a7c072f98add82699d200c67d252c46746a3a14f4c20dc92",
+   "lines": 194,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Boar.lua",
+   "sha256": "e529b2e509417f0bdf6067f4a6102a0c26904a170e441c3d7a6d918f1b9ee8b5",
+   "lines": 527,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Brawler.lua",
+   "sha256": "a5d855eaba19e512a12bf599d5675cf6c655df5de3f77dc58836d81da3d1246d",
+   "lines": 200,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_BrokenHearted.lua",
+   "sha256": "b173758213edc11f7ec7c57b7d29024577bf6d9885c88a2a200c96975fae2481",
+   "lines": 106,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Brute.lua",
+   "sha256": "83c490efafc4b25d2a8fae60fda91b1c6f930976522c0ff7a46ee9d32013a3db",
+   "lines": 837,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Captain.lua",
+   "sha256": "d10eb2b25d1879e96ae2887cbe364142599ee08917b9e8c52258316f32a7caa4",
+   "lines": 364,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Carrion.lua",
+   "sha256": "e4f0f9415217430654cafdf6d1c277dc502ecb14c7b6417eb2942429cec0f607",
+   "lines": 171,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Charybdis.lua",
+   "sha256": "338e23af532ce7398b9b13a721216f13e8a7776017ed605cbaedd604a55ad84d",
+   "lines": 564,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Chronos.lua",
+   "sha256": "0db46aaa3afde45fc08372baebf48bfba0fd004160eca373608a1cede25b1c5b",
+   "lines": 5989,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_ClockworkHeavyMelee.lua",
+   "sha256": "a9ad1fc65a88dd70353f671d310d0511514b5f2d016908779fcedf7d92f03522",
+   "lines": 115,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_CorruptedShadeLarge.lua",
+   "sha256": "f511639c5129fbac930f75e04f46c8da4c44131c91d1c0c3d6e8eddefeb52f1f",
+   "lines": 88,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_CorruptedShadeMedium.lua",
+   "sha256": "ef618c99c2d49e9daba17e1353659380e4fcdaf0aa62fb36a2da162bdd3df615",
+   "lines": 92,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_CorruptedShadeSmall.lua",
+   "sha256": "48546dcf0bec449d6edd1870fc6a735a49656a03a0548c07781b8dc1eb3feec4",
+   "lines": 84,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Crawler.lua",
+   "sha256": "607e866fb51183c095e784139c56efaefe1812f7ff845c55207b58301a4f49a4",
+   "lines": 335,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_DespairElemental.lua",
+   "sha256": "ae35d9ba163e9abb5620b1bd4ed59724a0dfe9c1c5dede4b8b0e80350aa50a72",
+   "lines": 99,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Dragon.lua",
+   "sha256": "578cf50e2749a254565f45e9db5e0f4b5ebaea001d5e48d58ac9bdb453d4576f",
+   "lines": 253,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_DragonBurrower.lua",
+   "sha256": "ee297732a973326bf8305a83c33fa5756e36546a78f350dde715ff63a76945f3",
+   "lines": 255,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Drunk.lua",
+   "sha256": "22800a819a42a2f0a70b014c4290949eecce2089b4c464c21dd3f2076bdf9d70",
+   "lines": 128,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Eagle.lua",
+   "sha256": "96cb8948b4ef713fecd0d8bce853c992ff85bedce6547752fe29e7c527df9ac3",
+   "lines": 125,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_EarthElemental.lua",
+   "sha256": "6ede0a87f155faa349cbf8e74fc84311d481b50734943e0c639606b15c23841b",
+   "lines": 271,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Eris.lua",
+   "sha256": "fcb5583f4678b2402c0d6c73de49d1c9a603ca5647d94296810296a98d648176",
+   "lines": 3672,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Eyeball.lua",
+   "sha256": "b39e3468ba31f6466e35f18f4528dd440b2996d41f2e64a89538023142a519f9",
+   "lines": 285,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_FishSwarmer.lua",
+   "sha256": "a32520e3ba2e02c9d8625100b5c98c43382b7cfce18d6ffdc117eb8cd7f5fa59",
+   "lines": 204,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_FishmanMelee.lua",
+   "sha256": "091c6d64d26ebe47ad6cf44c9ab5986096d1aa31941c83e02a74580aad8ead0f",
+   "lines": 147,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_FishmanRanged.lua",
+   "sha256": "0589b18948d52af87617b2054efcd644488eae2a0f83c2d6f12c9c433a8ef561",
+   "lines": 111,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_FogEmitter.lua",
+   "sha256": "7f9bf8934a10fc1cb07fb94ae60bf0aaecd241fac195c72ee827b1cc7f8b9f65",
+   "lines": 201,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_GoldElemental.lua",
+   "sha256": "6af49824c9c085b5aec4f76afe50ba29ea5077a4b653305c211b2e7ab46769fa",
+   "lines": 174,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Guard.lua",
+   "sha256": "40f51a9eb35f96ac1b545cc13ff0fbf6fcaabd9b6ad439fb41907d4266b0bc9e",
+   "lines": 170,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Harpy.lua",
+   "sha256": "1a07dfcfd3554d6a510bcb6fe83c5148024099fbddd4a43106d2ef0c34321683",
+   "lines": 225,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Hecate.lua",
+   "sha256": "4be88c40b99f0a55f89815db3cae23f0411067fa9e82a56086db9cfa45f6c6d2",
+   "lines": 7163,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Heracles.lua",
+   "sha256": "624c83b10c6969545a0a69307cc8b584f56c88724f6380421b9fe2b3c36abd30",
+   "lines": 1018,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_InfestedCerberus.lua",
+   "sha256": "c0d18e86e8b56442075015739388f69514b0ab96e8b38d084e83bfec35aedbee",
+   "lines": 1069,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Jellyfish.lua",
+   "sha256": "88dc53490ee681350d13668df8cf5113961769081c7199e6fb4970f43135e26b",
+   "lines": 152,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Lamia.lua",
+   "sha256": "421bc69450ac755fa0d0a4d2cbede7f7b33a98a17a99a685f3371408d60ef021",
+   "lines": 199,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_LightRanged.lua",
+   "sha256": "ad33a9eb7dfffc15796733226111c38d9cb5033e8214a4231a43f4136adc1c19",
+   "lines": 163,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Lovesick.lua",
+   "sha256": "b7be990e8be66e9dbb15ad4f5d9c66877e45a8332922985ce4721477b40957a2",
+   "lines": 196,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_LycanSwarmer.lua",
+   "sha256": "4bd9785fc5854eec7051c90a8ce57d540ccc9b915d11576f205b4a8c1107b558",
+   "lines": 136,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Lycanthrope.lua",
+   "sha256": "3ad9ebb8625f3e3e0212617a27fe49d5ed1051d679cd76736f30ed75e4a5f0bd",
+   "lines": 155,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Mage.lua",
+   "sha256": "cc86692dbe1134de3eaaa241914e5c4900badc7894bc1b45ff402e554cf35952",
+   "lines": 224,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Mati.lua",
+   "sha256": "e5cd5d3c37b7bfdd1bb9281e00fe97e81faa6ee51a14ced923e965f470abbbbc",
+   "lines": 212,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Medea.lua",
+   "sha256": "8b0d1833afd11e862939592c25ccc05f5f016786f86e68ae84a253084d245edc",
+   "lines": 207,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Mourner.lua",
+   "sha256": "ea438c740e6013c5d45d78d12bc49149cb4dc76ec805a858e40d9c5d4c9a0951",
+   "lines": 182,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Mudman.lua",
+   "sha256": "6717a2b6f697167ea0e717ce2923f3d01e93ad0a66b480f427e12dc66cc7100f",
+   "lines": 306,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Octofish.lua",
+   "sha256": "b76367bdabf73ea351526c927c37514b5d5751384a74c864fd1b7fb99570a50e",
+   "lines": 246,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Pig.lua",
+   "sha256": "300e3fd5417178ca3100faab7873406d007d6fde79e37482a9edf1ab53b18201",
+   "lines": 137,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Polyphemus.lua",
+   "sha256": "9d5805d0607a14f68ebd68c12fc566c26477e1dd13881869f2418a392da49863",
+   "lines": 4502,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Prometheus.lua",
+   "sha256": "bf9e68bf90140f0ad73964c86cffbfc4fe4d57910b11359bce1efb1cd15baded",
+   "lines": 4590,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Radiator.lua",
+   "sha256": "2806a87d13a281c91f881d23509745530163c4732e034b532c5001b655da9c4b",
+   "lines": 169,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_SatyrCrossbow.lua",
+   "sha256": "c815500f57ea84e28b692a7f023a599ef1ac9630d1d5ec6f7132ee11cd779f33",
+   "lines": 185,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_SatyrCultist.lua",
+   "sha256": "c8f42643c351ec7ba803d102edf0d001c76fa0c9c9b5b854ad2469d6a3539c52",
+   "lines": 83,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_SatyrLancer.lua",
+   "sha256": "5763c45b01135f8bff5acd4721f127efc309c42b0684beec87fb6d6ebbb2fadd",
+   "lines": 284,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_SatyrRatCatcher.lua",
+   "sha256": "0bb4865d5958a50f2cb12f744ab2c6c1f509be54a7f515c2021ba63ac487d342",
+   "lines": 191,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_SatyrSapper.lua",
+   "sha256": "eda7383c30ae3edc1dba8e2eb8a830353ed5b54ca1b89f6ccdb9e4e752fed0ab",
+   "lines": 185,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Scimiterror.lua",
+   "sha256": "4d8894b2a6f77a316ad9afbbc1d9ce028e806644d9bbf3702b0ce1df611d622b",
+   "lines": 127,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Screamer.lua",
+   "sha256": "b26bea706670d90d07ca401bd1963bcdfb1607720cf6a04f9dd12622c5959779",
+   "lines": 222,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Scylla.lua",
+   "sha256": "a02333a195f78cd40c841a82617c47abfc73d0d87ceb079c3b7629e1986c2676",
+   "lines": 4105,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_SentryBot.lua",
+   "sha256": "b772b390a4808a1debf65f64914d2860ef753deeaff766374f88938bb5b0a128",
+   "lines": 140,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Sheep.lua",
+   "sha256": "26cb25db4a8a39acd2e74939362ed4c6f9e12c44a063fc1fab4c0bbb0578a117",
+   "lines": 354,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_SiegeVine.lua",
+   "sha256": "2ebcaef53003aedc82c1b61fe7861116d66739261c45c64f541f7764d26a0f6e",
+   "lines": 144,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Simple.lua",
+   "sha256": "01b0a289be2f693b0719ac9223d2d7db734b4c378107eade31cc6c775a535052",
+   "lines": 251,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_SirenDrummer.lua",
+   "sha256": "f75f387dd3831c9fffc4cba0da3450fe826be997826656c00e88dc2eb062559e",
+   "lines": 432,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_SirenKeytarist.lua",
+   "sha256": "a23637236c6fef64471ff88c27e49ada65ddd8339275f65a4d14ccc92dffb1f1",
+   "lines": 380,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Stalker.lua",
+   "sha256": "c886d9c6e83cd51642af3b495f3ae66a2a5dbe8c369114c2d1c6bb3a7e072ecb",
+   "lines": 551,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Stickler.lua",
+   "sha256": "d74a90d9a89c5a0a92126861618d929ac5fdae1347b63c8f7747b16595fd190b",
+   "lines": 127,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Swab.lua",
+   "sha256": "e146a0bc4108ae8b973956bf4018617da70742706f5dedb7659d2bd88aaea61c",
+   "lines": 129,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Swarmer.lua",
+   "sha256": "36316421e9ca9bed61980a7ccce30fb2e8850052f23808ad84ae6f082bb6995c",
+   "lines": 151,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Talos.lua",
+   "sha256": "923f78876bf826532aa21dc643e86e642d7fc8a9829a96285e0f7b5b90392bb3",
+   "lines": 114,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Template.lua",
+   "sha256": "ce27f7422e4b826ed169c7d3738b935bbc7a570e498f2f33833f92c363db316e",
+   "lines": 29,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_TimeElemental.lua",
+   "sha256": "ecccd2dbbae96c7363e32c02189c1e67d5dae915250612f2334f3ae84891d2f9",
+   "lines": 198,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Traps.lua",
+   "sha256": "dcc9783ad7cfd45a7d149f7dc4b4e5b5ff1a1ffa1192302765addf82e116cf1d",
+   "lines": 2893,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Treant.lua",
+   "sha256": "d93a44ddd8ab5ac420aec8b4e4e3121791fd4732d0391c4c25a0fb34213c0512",
+   "lines": 252,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Turtle.lua",
+   "sha256": "b4cd66d93a1700950e0579172a3c584c9708e4ddb79a8b78f0211692b30b46c8",
+   "lines": 125,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_TyphonArm.lua",
+   "sha256": "857cef13bc490e76ebe5877077f3034e16d189a18854ef3d0a33e492c6eb3702",
+   "lines": 247,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_TyphonEye.lua",
+   "sha256": "b125b261fe60b665548891be993a613837a1e41a3446fde90d4dc84c44de841c",
+   "lines": 454,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_TyphonHead.lua",
+   "sha256": "9c34b25e014c00c123f5f6890154bf811b67c5bef059cddb2594ea1dc2670bc1",
+   "lines": 3521,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_TyphonHeadAdd.lua",
+   "sha256": "bd3f40ed738b94250ed4fe759f9d8d5a4ea440eb5b74e22275dfd3cefebd7046",
+   "lines": 288,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_TyphonTail.lua",
+   "sha256": "178ad634149e003fd64d7dec84e5022e32da127ecb33f48848042bbd3d92f1c6",
+   "lines": 557,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Vampire.lua",
+   "sha256": "aec610c1cbc10373921078f67f566f416c37c9f36ca3298c9bd4043567977fc7",
+   "lines": 111,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_WaterElemental.lua",
+   "sha256": "c23745ae3009d3115968b6580650fd6965f62b5e0966906dc628b117d92f0f53",
+   "lines": 128,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_WaterUnit.lua",
+   "sha256": "6205d63348f8b3e389bdbbd503f50c8872c14d08d6532ee51556550a9053dd77",
+   "lines": 194,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Wisp.lua",
+   "sha256": "d14f2c29c8631ccb38ceb982188df937e6468f451d99ac398aa9bfc1d85c01ca",
+   "lines": 163,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Wringer.lua",
+   "sha256": "c3a569108aaaf535e4c91b9eb74fd7154e50910a176f9b4840726df842e217b4",
+   "lines": 117,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Zagreus.lua",
+   "sha256": "950f41a28cb54005ecb8e8fe7a82ec36c3c67162857c4dbd599aee42ea371e42",
+   "lines": 2786,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_Zombie.lua",
+   "sha256": "c89380a889d37c3fb803db9201ab14fc3c037682c9655ccc901e2543a45a3be3",
+   "lines": 292,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_ZombieAssassin.lua",
+   "sha256": "73c7d8abfa423d275347c17e0067def9633e71135fb9cd5f0c8221ca87a78842",
+   "lines": 206,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_ZombieHeavyRanged.lua",
+   "sha256": "270111e2b3e54e833e5e304c6999112e781fb1b62a4ac85c82e0d8d6bdf637c5",
+   "lines": 152,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemyData_ZombieSpawner.lua",
+   "sha256": "6e6bfd969d135082015f3df3c6b1e545a68b4f9999fa9325063d10db659e442f",
+   "lines": 147,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EnemySets.lua",
+   "sha256": "de3d7ee875e1557fd789c1736a43278cbeb30ef997ec670a53baf45f89b95a89",
+   "lines": 682,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EventLogic.lua",
+   "sha256": "94f0cc50e81d4d5cb1c9440942a80669a1015a278cc331ee1c00e0bff691aec8",
+   "lines": 1937,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "EventPresentation.lua",
+   "sha256": "8bad99a6bff2804a3c7cc4709a375b110b2862a9eaa78911693c90ef273211cf",
+   "lines": 3970,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "FamiliarCostumeData.lua",
+   "sha256": "9ed2862e48114ec92b2a40e400c3536994b9204c9d2b571167a84223903e586f",
+   "lines": 1136,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "FamiliarCostumeLogic.lua",
+   "sha256": "3c8ff6e5330abf5ef9f489ce187c038ad157a5cb27227e817dcb725a8ff560b6",
+   "lines": 257,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "FamiliarCostumePresentation.lua",
+   "sha256": "c25043802a2bac83bdded288cd557d8ba7e5c9676efd92cee55d511675d4edda",
+   "lines": 197,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "FamiliarData.lua",
+   "sha256": "5a8e079c729ddf2d4f756fd4a5f1938466265174a33968c3a9d80f7f512d37b3",
+   "lines": 3759,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "FamiliarLogic.lua",
+   "sha256": "97f62d6815c55c89aa55129f582c07855d3821768c2534853cdc1b182fff25ae",
+   "lines": 1234,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "FamiliarPresentation.lua",
+   "sha256": "5d1981ec369c687a6e2596e492b8132f46c232aa5bda0b7c0e601ca1982d3004",
+   "lines": 1157,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "FamiliarShopData.lua",
+   "sha256": "6f2bd1c0b219adc8b336d4a788b090adcd6000af4c0235d498d3c2a2e36177b0",
+   "lines": 848,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "FamiliarShopLogic.lua",
+   "sha256": "7669f18a5906f156aeab2d6206d7716fa58d29a98d4d3beb8c7f872b55212eff",
+   "lines": 453,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "FamiliarShopPresentation.lua",
+   "sha256": "a8898ced65c44bdb4e4a040d72e2411acf6d1914153fcc8a757d61d3ec5be86c",
+   "lines": 197,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "FlashbackPresentation.lua",
+   "sha256": "ca5e41532a30e7b3805c17cd786d02cda52390559914eb253afa4ae5359de01c",
+   "lines": 827,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "GamePhaseData.lua",
+   "sha256": "b942bcda3b0647e28ae7ef9621769550559bfec038cf20c7d273e95d43b4a620",
+   "lines": 49,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "GameStatsData.lua",
+   "sha256": "d88c5a31c132f9f042ec1d5a363a5554e2f4398bf12ad3895557028ca1386116",
+   "lines": 330,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "GameStatsLogic.lua",
+   "sha256": "f42ac8081306448e3e6a880e9eea4195dbd4bdf3dc652355b6a9433d6d97c016",
+   "lines": 460,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "GameStatsPresentation.lua",
+   "sha256": "93dee8fda84c6405dd8aceb3fa34bc08d8a8c122b6165c62ae0bdf8d810e95fc",
+   "lines": 20,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "GardenData.lua",
+   "sha256": "d7b1789c4064ee2f0fe42852abf7c847bca34ba2084d2b7d915e19953d2fee12",
+   "lines": 321,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "GardenLogic.lua",
+   "sha256": "b5203e62b181584880ff3dc6aef510c3042df8c43f5957f82b8e191af68f82fd",
+   "lines": 187,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "GardenPresentation.lua",
+   "sha256": "b02654b985be95d539a60b2de82736c3b05e4fb4761383dfb17aea86f966862d",
+   "lines": 162,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "GhostAdminData.lua",
+   "sha256": "529558a50c892476647e7d2ffd941481650c014a7cf4119f626ca25ca4426389",
+   "lines": 965,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "GhostAdminData_Items.lua",
+   "sha256": "bb84e1af00aa15300fc60eb521f9ac6af4c9436cd45ec0193737e26ae4f54d2a",
+   "lines": 137,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "GhostAdminLogic.lua",
+   "sha256": "c0344bbdacfae2eb5e8711b9da36cd70869415da209124e39fa7813dab6a5cf3",
+   "lines": 772,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "GhostAdminPresentation.lua",
+   "sha256": "c352fcafa67382e81b9dc71a290ae9cd7ed9988d1c22408daffde4afd10cea91",
+   "lines": 564,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "GhostData.lua",
+   "sha256": "eafc1014b5380f287482dffc186af3cecbe9eb55af51ed008a2d944c23b84a0a",
+   "lines": 157,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "GhostLogic.lua",
+   "sha256": "4d71791ccc57b1e6ba00145f864fb1fc1bdfdf95cd15e6d3e8112f762630063b",
+   "lines": 210,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "GiftLogic.lua",
+   "sha256": "b08efe43b6beb0f5bf621af8937e2cccdead8e46eca8cfd00d2d00150bbb3964",
+   "lines": 429,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "GiftPresentation.lua",
+   "sha256": "b8da4c9d314b843707e1bf2ea85cfb1b84dc28534126874bd7fb5f704993d7ac",
+   "lines": 218,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "HUDData.lua",
+   "sha256": "038e8ed28eb646f22cc07a70d874d0c5c309844c77fd7d4b871f7d2a963976e6",
+   "lines": 688,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "HUDLogic.lua",
+   "sha256": "d52022d6db02823848136f2ea651cba57904b72b35741038952e011621504ffb",
+   "lines": 1901,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "HarvestData.lua",
+   "sha256": "764d78d02ebed5d761a98ecb699c3f3ce2161968c7e007aab378231c465e0578",
+   "lines": 3251,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "HarvestLogic.lua",
+   "sha256": "3c92e790a5e585769e88ecd4dd3d37c9f73b6129532640fe5cfbebf781987b70",
+   "lines": 1215,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "HarvestPresentation.lua",
+   "sha256": "c15f33964be0f8a9218c82e8c3963aa0e68687ab537ea18232cfa3fa8a9e2a7c",
+   "lines": 1179,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "HealthLogic.lua",
+   "sha256": "0f943787a78b4da95123409854a772ec6ea1fa29f4a509240020a606ba84655a",
+   "lines": 117,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "HeroData.lua",
+   "sha256": "ef786fcafcc178c88bb4b6e7080c613f651b64df71a968db50082c6e6fc9d50c",
+   "lines": 15113,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "HubPresentation.lua",
+   "sha256": "5415582f5e0b9051f1ae43bf047d2a8c7390eea53e31ae8ad6fcf4daa4279ff9",
+   "lines": 5852,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "InteractLogic.lua",
+   "sha256": "da50cb72bcf80855de627930a0745f21abca22c4744a5ffb53c21553f9e7b584",
+   "lines": 1624,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "InteractPresentation.lua",
+   "sha256": "de0609a87d65f43afbfbca31fc494ac3838cf13569a71fc33969105dd1176dfc",
+   "lines": 483,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "KeepsakeData.lua",
+   "sha256": "244f8729c60215740fa5c8bf58bbea434be9d444421fbc7555485d2d6cd675af",
+   "lines": 1565,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "KeepsakeLogic.lua",
+   "sha256": "35137290593556b6a360861ca437f28ad363df59563300519b25c0e082b9790b",
+   "lines": 1404,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "KeywordData.lua",
+   "sha256": "9dcd0100144da3cc9d5f1a8a5e1caf6cbd99afc48cbd7d9ba93b23412f9a1ffb",
+   "lines": 345,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "LocalizationLogic.lua",
+   "sha256": "5768156bd95e7fa729e1c0c1ec37052944d4c1ec346157ff71df60f89e3d7938",
+   "lines": 78,
+   "roles": [
+    "executed by oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "LootData.lua",
+   "sha256": "64d50a847e193c2f6602493acb956820c7b3ee44de8d074043e03c25320000a2",
+   "lines": 2069,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "LootData_Aphrodite.lua",
+   "sha256": "2c788b4548703be9200378675d30221f817a79ffaeb077e9c4427e2c1e3b1c60",
+   "lines": 4183,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "LootData_Apollo.lua",
+   "sha256": "5c4ff32f6f94384b2c7b95301f07043b0485929d18cbd6eaaa3a19de4d585f68",
+   "lines": 3907,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "LootData_Ares.lua",
+   "sha256": "945eccd8dc97b7204c06bfb9d06d37605713d49597333ab03da9279fc130826a",
+   "lines": 3579,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "LootData_Chaos.lua",
+   "sha256": "63d8ea3839d5e585ade60ed2dd8aba2eae42d4c2a48743e69495906d83773fe4",
+   "lines": 3778,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "LootData_Demeter.lua",
+   "sha256": "de585b155570ed1cec103e4ab44c469212198881a54584aa2c517aef2dccc3a2",
+   "lines": 4259,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "LootData_Hephaestus.lua",
+   "sha256": "a40a74fd8a74d0479da55dfa7d6ee7bfa32af4050428205fb11bf7bffabd3366",
+   "lines": 4750,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "LootData_Hera.lua",
+   "sha256": "4bc80113eba515ad0719fa8539b27aac13c4a5ec6794ef43a6b696eb58d7f226",
+   "lines": 4383,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "LootData_Hermes.lua",
+   "sha256": "52f9847a0f394b5b465cd22d7c774fd6917fef4295e90733332efd430c602484",
+   "lines": 3943,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "LootData_Hestia.lua",
+   "sha256": "e711f06f34bd6b7078e52a4eb9883d94439026b98366863782f17a40cc87b260",
+   "lines": 4435,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "LootData_Poseidon.lua",
+   "sha256": "465f6800fa00e038992f8b86d8f2ad66e676538aa481a2ece6d28b3372b1b8cb",
+   "lines": 5804,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "LootData_Selene.lua",
+   "sha256": "93735c4f3eb41c0d5159a71354287c3dfe575308f55e68145d52a1953cf2a276",
+   "lines": 4393,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "LootData_Zeus.lua",
+   "sha256": "1ad4009c6a6af0dbc5f8b224a40002096b4dfe19879ab4510747e5c5a21eced4",
+   "lines": 4446,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "MailboxData.lua",
+   "sha256": "037f766852431145c47a2f03ff98405d4d177d8cb500a69ce87f8f8478ec8cbb",
+   "lines": 463,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MailboxLogic.lua",
+   "sha256": "26944d13055a0c5af70315d0b329ff13a8a7852fcdec1ed6432b56cbaab37bee",
+   "lines": 486,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MailboxPresentation.lua",
+   "sha256": "a83ebc16e7993dedfff123c85ac02c12761343b29aa498b7cfd1b49290394294",
+   "lines": 114,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "Main.lua",
+   "sha256": "cc64a8d7838cf60198d20e8d3c33d7b7792430bc4d86e700ca54925d122d236c",
+   "lines": 605,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ManaData.lua",
+   "sha256": "6b5f84739c948e7bab6c98c359b47f687b9009b35f4c5e5ef854c63bd08a2ae1",
+   "lines": 28,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ManaLogic.lua",
+   "sha256": "4a8c46b75971085c1334957aafe6cc47a123007e29974870058a14944fd83d9a",
+   "lines": 588,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ManaPresentation.lua",
+   "sha256": "2adc9a41444e402fb5258ddfc0cbc88f244d36765c4aaa23acd4db53a74c44cd",
+   "lines": 175,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MarketData.lua",
+   "sha256": "1ac6232416251160567e50f94163f12daf4b1fd141cd0320704e3409e8bbc404",
+   "lines": 1729,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MarketLogic.lua",
+   "sha256": "bd4c6e70b99bf4a8a3625f83580ebc9a567f36a0f78364ff003afcd4cd8007d2",
+   "lines": 778,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MarketPresentation.lua",
+   "sha256": "ce41d56262fd70d710a38d24e00fa17173a7103568dcf58e8521be1785ed61e0",
+   "lines": 104,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MarketPromptScreenData.lua",
+   "sha256": "ccf2405e3745397662bb719a0a70e49435a7f55221cf0d54fcefafb75b8f2815",
+   "lines": 122,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MarketPromptScreenLogic.lua",
+   "sha256": "85c552198ad75eb0c57054a95a309fd78bbe1a5f1d69457efc76529282523ff0",
+   "lines": 49,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MetaUpgradeCardPromptScreenData.lua",
+   "sha256": "59c04f8806efd7f756bb368c840bdb44517ca2e2370739fcd1accb6140417636",
+   "lines": 553,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MetaUpgradeCardPromptScreenLogic.lua",
+   "sha256": "a93c8ea9300ac14c9ead10fbd75ff52cdf4eabf34db23ecf0f318cbf774539be",
+   "lines": 136,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MetaUpgradeCardScreenData.lua",
+   "sha256": "bb5008f2af72c4187ebf55f841320a8ed90e0f13da8b829424948fecd0a0c24f",
+   "lines": 1546,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MetaUpgradeCardScreenLogic.lua",
+   "sha256": "228ad33a9ef71af6142109afd6105c3b599759ee600df12dd638ba2b33f41752",
+   "lines": 2019,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MetaUpgradeCardScreenPresentation.lua",
+   "sha256": "82a45a243b0c7344cae6e96c1b3c0692a863663809cd38d26a23afacc6cfc4f3",
+   "lines": 463,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MetaUpgradeCardUpgradeScreenData.lua",
+   "sha256": "8f45ade2118e5c1f1f23ea98b6b3e2d698eee07d0e14179b86051c1c5efbb22a",
+   "lines": 459,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MetaUpgradeCardUpgradeScreenLogic.lua",
+   "sha256": "d65be170cf0dcc4c2010139895b877dd2b21a01e21b05251ebf2b791e8ea1eaa",
+   "lines": 402,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MetaUpgradeData.lua",
+   "sha256": "9023e35c8f74e466aeba8287f618bb439000ca93e9d8a5eded7abe0f1a2882b5",
+   "lines": 2165,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MetaUpgradeLogic.lua",
+   "sha256": "baef38ab67722b48d54422f551e54fb5fefb861e5a1ce7b39c98852015f4ea27",
+   "lines": 714,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MetaUpgrades.lua",
+   "sha256": "20ba9859f627a8532465c4a4e72f57040e170277d594f6be831236e88dc366b6",
+   "lines": 67,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MusicData.lua",
+   "sha256": "210c17bc51d7c3196595dd1a70f6ee06f58a323c023213975afeee95df071e72",
+   "lines": 945,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MusicPlayerData.lua",
+   "sha256": "7b2b814e942587edecb722c4f8ea48035dd0debb73d34a27ff23a8ef9ec07c14",
+   "lines": 1581,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MusicPlayerLogic.lua",
+   "sha256": "5047e8416c09809b086a1514a56fd32c64b4fdddb1384ba7802b4350a46cbe2a",
+   "lines": 410,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "MusicPlayerPresentation.lua",
+   "sha256": "93527d6d3251422c75cf2997af398aa86efebe9df0b8c31e84938f7c9a638775",
+   "lines": 180,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData.lua",
+   "sha256": "494a278163e4b55e95d3479747a339c94c79fa9b098bc43e05167857f990db33",
+   "lines": 12240,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Arachne.lua",
+   "sha256": "97877939610096bd9e816ae28ca2667fd172519f1124cd8df9345aba937136f7",
+   "lines": 4396,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Artemis.lua",
+   "sha256": "3a1cb7a56dad875c9959244d9d73439073515dce6884e871341bfd5c6b2793c6",
+   "lines": 4599,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Athena.lua",
+   "sha256": "3ab70afea115bb62bb7f839fe5f6d4f5a5c1760b227b5aa94817df9073fca3f5",
+   "lines": 3508,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Charon.lua",
+   "sha256": "8f47f4215fc0e9ea10c77893bad3b5dd7c5f7fc5acf075f7fd1adebcded9023d",
+   "lines": 2641,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Chronos.lua",
+   "sha256": "24e771a8eb50059ec1adff03e1126f715125c989277b1f825d0f8093dba5e258",
+   "lines": 4389,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Circe.lua",
+   "sha256": "955b0ba52ac200d65a9765a97e90d174bdbc8178d7757d898aee78081272376b",
+   "lines": 4114,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Dionysus.lua",
+   "sha256": "6a275033c9b6db090d7645d39eff957c256eb5b19d78596a7c5e7b64225f17fc",
+   "lines": 2873,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Dora.lua",
+   "sha256": "ee8b9bc242a0b2c2982727d15139847881ba81197a043c4ecb4e0b882379938e",
+   "lines": 7242,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Echo.lua",
+   "sha256": "8ebfd6a9cd2c12d43dee33898941ce83ddbb24475d69d9efbb6c2be752dca243",
+   "lines": 3082,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Eris.lua",
+   "sha256": "2cbb1cb203d5613c2ff0165ea10da13224b7258adfed18c27a371132c117609d",
+   "lines": 6226,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Hades.lua",
+   "sha256": "c9ad56dc42c5286e247e100b6e1d25b0ea75ab02ece7ef590acf86fb3e32bf9d",
+   "lines": 7319,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Hecate.lua",
+   "sha256": "622d51643a23af55414820bd9614dfb80dbb79fb8aa073f5229a078efbe73d84",
+   "lines": 9345,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Heracles.lua",
+   "sha256": "443279d16c758eba38d306785ace68004cb28cbe1e164aea1b236a0cff1c8947",
+   "lines": 4522,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Hermes.lua",
+   "sha256": "beb33319a4a1c317960efe727f8439fb5f29627f912c004740dd7e0070c0f1fa",
+   "lines": 1587,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Hypnos.lua",
+   "sha256": "dfb4754411e152f3815140be449aa848aa11368f4b6b159768ac70885bfad786",
+   "lines": 3815,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Icarus.lua",
+   "sha256": "87afe931de71d79ddef07a4574cb8e31731a86b28350f009f903bf18fbbdeeb0",
+   "lines": 7228,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Medea.lua",
+   "sha256": "2985cc7531e2ebe6c0aa067d418b18ff74946c285a68a5703f3805f88cf84978",
+   "lines": 3936,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Moros.lua",
+   "sha256": "c03f240ddd569b9215c51a10a9702f93963ab9cb6298a206088a7c069f4f380d",
+   "lines": 8677,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Narcissus.lua",
+   "sha256": "55587025a285307f4b04071bd28a9d5a42aaa1133c1764ea0580a997d8c01019",
+   "lines": 3719,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Nemesis.lua",
+   "sha256": "c3b2469529d278073adbd75fcbcec67db851f72491cb61cc97adab470dc0ee60",
+   "lines": 13505,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Odysseus.lua",
+   "sha256": "73db48d00a8f1baf79d0013adfc28798a1953a8168af3e08419d6df74a7eccbf",
+   "lines": 11374,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Selene.lua",
+   "sha256": "2d3e934a9e51cf3038f74b0022b47e2b6008e02cc7022421c31784a8a64066e8",
+   "lines": 815,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NPCData_Skelly.lua",
+   "sha256": "d0d7418ba6fe540e28657dac6289e8eb1a938a3ba580401910b834fc85668c0a",
+   "lines": 6981,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NarrativeData.lua",
+   "sha256": "94494ed7a04a2a22af26621dab8cd17dceb78c401215f24f1db236ffc8ebe29b",
+   "lines": 9200,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "NarrativeLogic.lua",
+   "sha256": "fca2790a6104fb2f28e625fe4c8bb0dfb2cdeb4d5f93cf82842019c6d184f02c",
+   "lines": 1129,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ObjectiveData.lua",
+   "sha256": "e635ef5c05ba8a22e4af4ed3d4290ec20d31c0bd95c1aff9e8b1ac828940c816",
+   "lines": 1181,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ObjectiveLogic.lua",
+   "sha256": "4c5cc854f2d41ee8f677f2b41fd7a4761b85d83ba7727da71597f0686c4bcd6c",
+   "lines": 389,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ObstacleData.lua",
+   "sha256": "b2c6641e1c0072960807c1e9fa1d718f61b5b77d25c015f8e8d392706e5dc5e3",
+   "lines": 4194,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ObstacleDataG.lua",
+   "sha256": "d502b7b600cdaaa9ea9cf366fb5b8de6c6a3ca6d42c5f708ccfbb754d5d9f967",
+   "lines": 91,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ObstacleDataH.lua",
+   "sha256": "8332612a0815eaab27e18289293dbb6099eac54aaf02ee4c92eece195d2cfafc",
+   "lines": 802,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ObstacleDataI.lua",
+   "sha256": "ae7c0d5b19f87713ab2c0a0dfa3af30786df0e48cf5b269c928011fc3652bf80",
+   "lines": 441,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ObstacleDataN.lua",
+   "sha256": "8d733be7951bc560f90ab3ff91b86716f8c90e51edfeb8951797c3067e3d76c0",
+   "lines": 1098,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ObstacleDataO.lua",
+   "sha256": "fb83f51997ac2fe025c3a2d9d291f42ba06769299719e21123e017e6b9a613ed",
+   "lines": 333,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ObstacleDataP.lua",
+   "sha256": "4fcddc2067c245b9bd6c38bafb567cc8c4edd9b9a2b86f1baf50344dc9d9d403",
+   "lines": 1163,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ObstacleDataQ.lua",
+   "sha256": "0e1559b7634d4583de2dd633f4fddd57b319e2de4e51d612a1edd1d571b598ea",
+   "lines": 449,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "PatchLogic.lua",
+   "sha256": "2b907595fc188ab0f6b046508ceb1f610ab7bde9fa565eee7a397ed68678d612",
+   "lines": 1667,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "PowersLogic.lua",
+   "sha256": "285e31da5d73e83a4f2636c9b88ca242f408479fbfb67581d0630f41f73457e0",
+   "lines": 6748,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "PowersPresentation.lua",
+   "sha256": "920bddfffe94c91334316994c031b86b919526ff1e07745fec0ab48651d79d21",
+   "lines": 24,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "PresentationBiomeF.lua",
+   "sha256": "0dc96acda184372a3ac2d0ffae9470ee674057e023796180133267696c2a2f26",
+   "lines": 589,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "PresentationBiomeG.lua",
+   "sha256": "925bdbcc24b8510e6fee10a2d7e2c33e629e71d456031db60adc2796855aca96",
+   "lines": 1134,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "PresentationBiomeH.lua",
+   "sha256": "9a094df5eb41d3577af493f1b36cfba4f8247ba375b9e7eb115e9e08002eb462",
+   "lines": 865,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "PresentationBiomeI.lua",
+   "sha256": "e05ff0b7c0e4ad82db9ed664594d5a88847014b17c5242d6a34d1396614f236d",
+   "lines": 2631,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "PresentationBiomeN.lua",
+   "sha256": "9050362545248f6cf22a9d9cfcce79e6db5ecc338bb4b8e2fe7aceb47d16401d",
+   "lines": 545,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "PresentationBiomeO.lua",
+   "sha256": "fe22c12552cdf20a8738af77f82d557f28cd16949ba0f6882835ba2fb56f7925",
+   "lines": 994,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "PresentationBiomeP.lua",
+   "sha256": "d163fadde1a2e2a51039b74160291dc82793309830153294c940aee641ea0c62",
+   "lines": 959,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "PresentationBiomeQ.lua",
+   "sha256": "d21af47bab314ab3a48cd2a578dafc15f15f400090bce8c2fe2a8a24df2531b4",
+   "lines": 2809,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ProjectileData.lua",
+   "sha256": "987c805c0b7cf269b6c0dce9b4cffcfc71993adb97004a3f297cb03377ee41db",
+   "lines": 155,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ProjectileData_EnemyB.lua",
+   "sha256": "7c244f8b85a0e1ee88b5c0d8a4d03da6c2191afd4644db9794196217c3be213b",
+   "lines": 94,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ProjectileData_EnemyF.lua",
+   "sha256": "bea8845278c7b8fe0faecaf523a094eb86ed54961e875f7107176bd1845cbee2",
+   "lines": 358,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ProjectileData_EnemyG.lua",
+   "sha256": "16abddf428709aeb525050650d7516ae670b02031e086457b5659b720fa3529a",
+   "lines": 463,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ProjectileData_EnemyH.lua",
+   "sha256": "6236490e9af9e1b2fc6c8fd6e7b2e99b9879a0a72ea1b4dc823dab70ae240366",
+   "lines": 476,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ProjectileData_EnemyI.lua",
+   "sha256": "f4232e7e53843063b47955e846a36498700c80175b09b1847a3bab711b27a977",
+   "lines": 642,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ProjectileData_EnemyN.lua",
+   "sha256": "d1962b6944bb8096f19495ae8c6ba9174d8476f08c079c69fad9fbf9c4efe798",
+   "lines": 510,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ProjectileData_EnemyO.lua",
+   "sha256": "ae04ac06c35a1529f30bd0fdbc841fcfe3216af62b214536f1a605e385266f45",
+   "lines": 505,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ProjectileData_EnemyP.lua",
+   "sha256": "82058e237443a3ea2fa603f731254f2a96a248d1f3a1ba5f6ffe92de02c19b6e",
+   "lines": 663,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ProjectileData_EnemyQ.lua",
+   "sha256": "cd0e993cde6026e6277a476a38ab1e731865df6505512382ced1d3b55ac70083",
+   "lines": 649,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ProjectileData_Familiar.lua",
+   "sha256": "99f65599b018850f012ff9f89015cd66db74ecac5a2280edb8a0685889aa4327",
+   "lines": 82,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ProjectileData_Gods.lua",
+   "sha256": "95f48ac6b69c20398d96639d20bc4aaff267af0b67c6251f2e4586e836f7ee82",
+   "lines": 566,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ProjectileData_Melinoe.lua",
+   "sha256": "f61a1ca1331a0896ddd533637317db33ec7f6e4affe39bbf57d35aa76ed44df4",
+   "lines": 504,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ProjectileData_NPC.lua",
+   "sha256": "2a6fec1ef0ebafc98a95b0bf740c9255c7fb9ebac654de216666019d978beddb",
+   "lines": 269,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ProjectileData_Traps.lua",
+   "sha256": "8f12dabdc34a73dfa7b9e0d7f26ca1d4dfe7418ae6e4719baa8991e1ff1eba9c",
+   "lines": 647,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "QuestData.lua",
+   "sha256": "df9888d6586e0f8644e31db093bf35452bc3ac057d0f144be2f2f1e8d1e64336",
+   "lines": 6475,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "QuestLogLogic.lua",
+   "sha256": "0dff8cb49c54715ffe13c1c2986553087688e9dbd2aec3fa1fe61943ba91c254",
+   "lines": 765,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "QuestPresentation.lua",
+   "sha256": "5ba3b6ad50c82b503415c6e4c29873972f8ccc47fbd089a72fd5d31bed30ef99",
+   "lines": 464,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RandomLogic.lua",
+   "sha256": "58080694c3ee2a228b01acc13a459a3a675801f24b61a9d0ab0609e60ed8485e",
+   "lines": 139,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RequirementsData.lua",
+   "sha256": "47743d3011418e4cacf54971dcb6c57a6a7f50429795b6c0cdb4bed650ec3deb",
+   "lines": 3350,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed",
+    "read for line references"
+   ]
+  },
+  {
+   "file": "RequirementsLogic.lua",
+   "sha256": "ac0a0de3d4974c291343d78a28ac6a82a74e9e1d64856b0e6aa3c9b15cd78a6d",
+   "lines": 1263,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed",
+    "read for line references"
+   ]
+  },
+  {
+   "file": "ResourceData.lua",
+   "sha256": "94b2dc9edc22c34b213ab78dea42f2dc76c80cbcfde14104cbe772b254a29b03",
+   "lines": 4778,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ResourceLogic.lua",
+   "sha256": "809bdf80b277179d45c420ec3873eebc36e7aca5f3e30d79ad4df01ddf8f82a0",
+   "lines": 1143,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ResourcePresentation.lua",
+   "sha256": "21f916c4c4a985e6db4d02cf00be225dca6509870bf09811b9a1445ce08e16fa",
+   "lines": 587,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RewardData.lua",
+   "sha256": "50c0d3d3806dacd58714fe47cfe951122a3f0667bbafc3b6a862b87bfd28f65b",
+   "lines": 250,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RewardLogic.lua",
+   "sha256": "dd1a774eb8a489d27729927ca57db352f1a6449cd06be8e23797461be26cc4e4",
+   "lines": 533,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RewardPresentation.lua",
+   "sha256": "08445019b06eb3cb81ff6b94f2197f7821d9d767ee03b2a5f23ffd7034cd038e",
+   "lines": 390,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RoomData.lua",
+   "sha256": "695ba15e5772f757532e5adcfdaaec426dc8f1cffad4d9e05f0cbaf098f1fbbc",
+   "lines": 749,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RoomDataAnomaly.lua",
+   "sha256": "fff855bb185baf4ec283f3639bfddf85066b4b3523b581017f9dcce530aff87d",
+   "lines": 96,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RoomDataC.lua",
+   "sha256": "f1d298b1ef762182b1820f40c624a804ab736c3d9937fbc0d319d12e8e0dd7e3",
+   "lines": 214,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RoomDataChaos.lua",
+   "sha256": "b66d3c0cddc0c819494ba12097ec7dcd8269fcf659a09795976d00bd2c2e1cdc",
+   "lines": 491,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RoomDataDream.lua",
+   "sha256": "1c14c95a1b46905f0fe75c0111e4a1bfc5c45a7d3172aab5d266bc572d08e86b",
+   "lines": 314,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RoomDataF.lua",
+   "sha256": "4d23b89616376dfa78060031abb5fe41dcaac39c113f546886ca4c476148e8b1",
+   "lines": 3309,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RoomDataG.lua",
+   "sha256": "e81d6862dab285625dfbfafac8e7ac89983a47884d46f7eea9354d2361eadf9e",
+   "lines": 2869,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RoomDataH.lua",
+   "sha256": "115b9864166eabffb4e83c54b174a649fd91b3eaa3068dbdf9fc8263d37eeaf1",
+   "lines": 2604,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RoomDataI.lua",
+   "sha256": "7c29d89765fc33e60ec087a06502a69ac01cc6c229aa6ad593d067af15449b5c",
+   "lines": 4563,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RoomDataN.lua",
+   "sha256": "0ab8a3e392bf077b85f4c90fbf7d6c9a0830ce67460774940819159910eec01f",
+   "lines": 4023,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RoomDataO.lua",
+   "sha256": "3791ca84e6ac660170dfd8d9ed108f8abea31f3577e9cdc7de3036c258fbd036",
+   "lines": 3091,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RoomDataP.lua",
+   "sha256": "5002765b58bcdd64b52d417547f6b8c81c3f7a4214bf76e3642853337c683e3c",
+   "lines": 2691,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RoomDataQ.lua",
+   "sha256": "599d45abe4d90315c5676c6cab286a17049a6ecae2e3dbf88da004115fd51fa6",
+   "lines": 3264,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RoomDataTest.lua",
+   "sha256": "d44dd36ba5c98a2b7b2e2cdbc2197fbe0e9cabb4c33ed2d275ee847f98a22bb3",
+   "lines": 563,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RoomLogic.lua",
+   "sha256": "affb8ee3dc2806e1b9a1a5f8f8c3616f9d2010f267e58f175095f5c16e072d5b",
+   "lines": 6019,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RoomPresentation.lua",
+   "sha256": "a79128e4a325efd48e9a0e463d53deec65438f37d30fa19901c9e896c06b2b41",
+   "lines": 3771,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RoomSets.lua",
+   "sha256": "0a183f31afb79ead6dbafbe21b5cc799acfe769b525575a1c172c1e4b4fb30dc",
+   "lines": 408,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RunClearData.lua",
+   "sha256": "d6e372b0e0f554d40dba7501c6a44b2c28dd948ac00d7123e31707b1383c8684",
+   "lines": 1742,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RunClearLogic.lua",
+   "sha256": "eaa05dc16b77814bce3abf2ea5beb945567e960e719233f1a943b9d7b790da47",
+   "lines": 266,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RunData.lua",
+   "sha256": "604497cb405551a4364ee9d5bb22ee35731c545ce3cef06a53dc4b6ab6e4b86e",
+   "lines": 1526,
+   "roles": [
+    "parsed",
+    "read for line references"
+   ]
+  },
+  {
+   "file": "RunHistoryData.lua",
+   "sha256": "dff362b73104f494c92b4d3e0fb6e5c80f64d907ecf4cdec0710add57f64fa89",
+   "lines": 721,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RunHistoryLogic.lua",
+   "sha256": "598241adbe261e6e1bfad703b529c7c8bf6005f51ffdd70e22a3eac54a10fa1e",
+   "lines": 970,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RunHistoryPresentation.lua",
+   "sha256": "530b04e7179fd01c71a3d46aa56693ad139720869915d5a89e8799a481843145",
+   "lines": 126,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "RunLogic.lua",
+   "sha256": "6598c86db8e1b3c7da74215665f0a0d4cf67d4a531323b489f6a3ce575d8c06a",
+   "lines": 2794,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed",
+    "read for line references"
+   ]
+  },
+  {
+   "file": "SaveLogic.lua",
+   "sha256": "2d85b8c7c69c295fa8663f2a7c81ba5db65bdf13d7daf41b03e3891a93932313",
+   "lines": 483,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "SellTraitData.lua",
+   "sha256": "38445682a73e639219647a8e7acc5d4108c81db7307b57085e547f4f847f5257",
+   "lines": 186,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "SellTraitLogic.lua",
+   "sha256": "718607362bd632520c0fb59aaf16b58e3157d12ba6b6869ae25b04c26d5f9ceb",
+   "lines": 463,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ShrineData.lua",
+   "sha256": "d8d7e6a3fcf0d8130031fee05b62e6a0195bbb8b143fa0afa2c063bac3e20696",
+   "lines": 1436,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ShrineLogic.lua",
+   "sha256": "652e4974de790428fdd3a11a44eb25a37c664f0fa5ef66fa06083fb0a0548ca2",
+   "lines": 963,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "ShrinePresentation.lua",
+   "sha256": "a684bb7baf9bb4aa74761e9e9cef59124b7f1b1474b70598e0df1e75fc050d1a",
+   "lines": 796,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "SpellData.lua",
+   "sha256": "a9a0e586c8dd665d8d14c39757a70dc3fca4da1a7dd852fdbaa88fdd00e41ed4",
+   "lines": 720,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "SpellLogic.lua",
+   "sha256": "83892aca4255a8499fb153851fb729568f1554c9d29386ebc05a45afbc0289c3",
+   "lines": 2867,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "SpellPresentation.lua",
+   "sha256": "76d8e17e7a797e13c005fef1cc6cb20bc2da6eed05aa628f5103a6618d43b3db",
+   "lines": 590,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "SpellScreenData.lua",
+   "sha256": "3dd152b3aa89f6356e06e6d36749aaa27bfb6e1b5f9f4682269222eb9f9b763e",
+   "lines": 168,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "SpellScreenLogic.lua",
+   "sha256": "fe51b1ccd7719620aba162165191876039cef5c0369132b83454088a15f381a6",
+   "lines": 403,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "StoreData.lua",
+   "sha256": "b8fb82bb4368ec8485c876b93f01d582e949740f73e9e59e241131aaa67a09a0",
+   "lines": 772,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "StoreLogic.lua",
+   "sha256": "7ee09ca5bb7a8c3928702bcc1fcdf67cb91cd23b0d49eed7acf799917048206c",
+   "lines": 1433,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "StoryResetData.lua",
+   "sha256": "58509042a27542f96d666071da2fa58ca3c3b227002e4ae628501b7d7738ef8e",
+   "lines": 1032,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "StoryResetLogic.lua",
+   "sha256": "f4eed0fa0c103c187b842207a81f0e59f6e795a74884d612a46305eab161d4d3",
+   "lines": 192,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "SurfaceShopData.lua",
+   "sha256": "1b6b9e288a8f355e0dba01d08b150c3bd359f60a036d6577b8f9c4d33d91dbec",
+   "lines": 177,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "SurfaceShopLogic.lua",
+   "sha256": "3220259d9d49935b50c5306e9443952676ab279cc86d0cc8c8fa3171e163e344",
+   "lines": 627,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "SurfaceShopPresentation.lua",
+   "sha256": "f8156181166c82f76ec6d44c7b34346ee5193cff60702a2051d96322a575fe6a",
+   "lines": 83,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "TalentScreenData.lua",
+   "sha256": "23066e76ecaca99cf1436fe7fbd8a1ac61cbf89e6598bbc977b62cd9495ab103",
+   "lines": 393,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "TalentScreenLogic.lua",
+   "sha256": "3fe9295176011190a8d3a36a707eed46882105838301c6770bb26e50889862aa",
+   "lines": 593,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "TestAndrew.lua",
+   "sha256": "9fa9a3c8e146f32e100a3cc3754829fc8c392d25d4afc0d3db0e73b128fd3aee",
+   "lines": 87,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "TestJosh.lua",
+   "sha256": "02d86b29e29dfacf53456198360be304216f15410a1ed90e03400f3e4edf76dd",
+   "lines": 26,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "TestPerf.lua",
+   "sha256": "8ea1eb215e91b0521b116096df14b6ed61fec8e62b17ec07c9e811a5ab621e40",
+   "lines": 128,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "TradeData.lua",
+   "sha256": "ec601a5b220e8b87d39255e700f8747eac6f26706e8bcf7aa7e9f32ba019b25a",
+   "lines": 400,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "TradeLogic.lua",
+   "sha256": "12efa6598e8e91d1ccb8cce58308acef4b968bb72df6317dcff500963c6d77c3",
+   "lines": 250,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "TradePresentation.lua",
+   "sha256": "8fafc7d4ea50d90b3652971a700d9f85657faaf9ed6499eba446b9f0617bfe58",
+   "lines": 81,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData.lua",
+   "sha256": "51336d163de106816eef1f8fafa1359a320638e18d5f92c5263de1ef25677dab",
+   "lines": 1401,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed",
+    "read for line references"
+   ]
+  },
+  {
+   "file": "TraitData_Aphrodite.lua",
+   "sha256": "ea57b1acec369c04d833b8c791ae6abe45237a23ad85a6671f5ce0696ab039f5",
+   "lines": 2181,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Apollo.lua",
+   "sha256": "cacb1ae3a14746e60e454dc07e8a4778084ce7c6b62ad87f2b46dd33178b49c8",
+   "lines": 2574,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Arachne.lua",
+   "sha256": "ac2d98941a81c9f75877f4fb453f03bdf2a15fe72f2bb6a27c1633e00cddfb13",
+   "lines": 517,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Ares.lua",
+   "sha256": "eb6cc08c96e4a6b1cc4a589d23f445bcf5fddc03605079f189c790b807b64bde",
+   "lines": 2193,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Artemis.lua",
+   "sha256": "3988466a08862b84957ff141f536ca71ab6ce6105b6e0f16e0e226f1ab65b1bc",
+   "lines": 562,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Aspect.lua",
+   "sha256": "254c6ba4c2b00d71852b19fbece490993097237e8c5a7dbf4cd386a93b5919bf",
+   "lines": 5409,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Athena.lua",
+   "sha256": "64a482ad870ea033d370573da18ace30feb9e650fcabffc27701cfda678e4ebe",
+   "lines": 551,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Axe.lua",
+   "sha256": "e5f1ed4ed39148a3384a0bc712ccb82b9e8bd0bc5f794e2ff60cb75c93a9eb58",
+   "lines": 986,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Chaos.lua",
+   "sha256": "6b68bad6a7fa358e7dad29de911541d95cd720e25b2bbbdcc5acf6d872be83a5",
+   "lines": 1194,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Circe.lua",
+   "sha256": "1a3f2d7d9b439313b62287c246b8ff304e19c8985eca32874e2c64df10d47643",
+   "lines": 572,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Dagger.lua",
+   "sha256": "b2f9c526e9a5ff8708b0170507afe956f875ebc38bcc65efb5c1b42409db974b",
+   "lines": 868,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Demeter.lua",
+   "sha256": "a493cb299b1a0f801014ca074642949c5da031dd9dc3c77a7c06a10fdd3204fc",
+   "lines": 2344,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Dionysus.lua",
+   "sha256": "af61dada3e196f4c87ffd5bf7c793bd083128611098575a5a1810f6da50cc457",
+   "lines": 655,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Duo.lua",
+   "sha256": "5cc7d6a5662d794364ca926b1118c63137ab339fe94d98f28d54820c150ce353",
+   "lines": 1651,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Echo.lua",
+   "sha256": "e2a6671258e214a3f52439449c151f6ddcc8ce8eae76355acef1731489d8b375",
+   "lines": 329,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Elementals.lua",
+   "sha256": "01160a645063b449035765635437f309387d9d67efbd92cb08a6b6936a413b4f",
+   "lines": 621,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Essence.lua",
+   "sha256": "27e0cedf257aa9eaabc11516e22ea9e910d6a42e9477337062d7a97290aba5e8",
+   "lines": 65,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Hades.lua",
+   "sha256": "ace7b7d44515d9f60b5da503203f3d6b9ff707a0260ed6ec0fcd0ec082610c44",
+   "lines": 586,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Hephaestus.lua",
+   "sha256": "91271a44a466cc02354df2406ddad62f9fb5a1f1c22cadd6d1d16cf485cf1904",
+   "lines": 2088,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Hera.lua",
+   "sha256": "53a6dccbb79468797e094bdbaf6c76177967f0614b08af2d5f67dc564be93a0e",
+   "lines": 2235,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Hermes.lua",
+   "sha256": "b6989a05a45e3fc87d67a19bc98583227ae3c7b12a4406c71b9e451d28919f10",
+   "lines": 742,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Hestia.lua",
+   "sha256": "bdbfe186af7aaeb317bc228428991f545777bbba411db3e53aa50127147614b9",
+   "lines": 2253,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Icarus.lua",
+   "sha256": "9236740eaae786a5c76f8ee012bd6d72a91f7fd755ce608960aab1e85099e390",
+   "lines": 598,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Keepsake.lua",
+   "sha256": "f7c30b532fb228f5d668592e698e89b7887fb1587c994d56d9df659e49eb82e3",
+   "lines": 3373,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Lob.lua",
+   "sha256": "8ba4de965f9baa1626acb0a3a6c4fb36d636fcce1be313d34c1a680b5218ab4b",
+   "lines": 939,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Medea.lua",
+   "sha256": "20bd0b08cf944d8b9381768372bddce03c15292f9391115d0f36fc84de2a39db",
+   "lines": 480,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_MetaUpgrade.lua",
+   "sha256": "98e577089bcfb25d97da54f83d604bb1b14b8849080a70d35ce72e16701bc78f",
+   "lines": 1247,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Narcissus.lua",
+   "sha256": "389d91c2b00ed7a9503624ee2b12f303326d9279de31c05f95b5a86b6c14fdd1",
+   "lines": 755,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Poseidon.lua",
+   "sha256": "fe12d766e7b408a90f48c04c8e96e25a0daa10a928a19fe6f4c368e2a21bb639",
+   "lines": 2441,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Spell.lua",
+   "sha256": "1622acd2b66b2f164a36c64dafdbdfecec3a2a2b9379435fc3ac222e14db5dee",
+   "lines": 686,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Staff.lua",
+   "sha256": "3762e40bf724712fa599d1f63bdfd64b0ed57fd85761da2766d0c38b0068e661",
+   "lines": 1139,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Store.lua",
+   "sha256": "da55e2b2ee4db2093ec878d33ddeea5e796d115a17c27324cf043d35f8d38563",
+   "lines": 512,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Suit.lua",
+   "sha256": "359644ad5f5d3bedd96eb5ef555f4728bc1cca88907ecef2170cf2e8727c7278",
+   "lines": 983,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Talent.lua",
+   "sha256": "ab0d3cb6d322c504691f9b52cbe37eb6a11ae926f0fc03f3c83cf20fca738157",
+   "lines": 3357,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Torch.lua",
+   "sha256": "30858382dbe5596b708cafee38c689a61110a920d6a1ed06222e9f35ae8f0c33",
+   "lines": 830,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitData_Zeus.lua",
+   "sha256": "6263e982e1d6ba03f8cb83d3b15c87a6a342dbc868d7c203e345ce5d59d1faed",
+   "lines": 2150,
+   "roles": [
+    "executed by eligibility oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitLogic.lua",
+   "sha256": "268c08251c8b05c6a26ca4f6f9642ea6c6a0314c62fc194dd853d96372b53c5e",
+   "lines": 3165,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed",
+    "read for line references"
+   ]
+  },
+  {
+   "file": "TraitTrayData.lua",
+   "sha256": "3f107d49d176e90d90083fd7303d9f869ce2dd124d53c09366064c10cf586933",
+   "lines": 468,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "TraitTrayLogic.lua",
+   "sha256": "76b547fe5c719fafe8ed3e609593d986648b2ccfd1b93be955112fe685b13519",
+   "lines": 1679,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "UIData.lua",
+   "sha256": "6339a5bd6cb21451a7f2a35c7250e5c79e82f5200a693ac53f54b50b9606ba16",
+   "lines": 2574,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "UILogic.lua",
+   "sha256": "6c01d52bc94c6018e392b0e40ce758c013b2788af805daba2552ad28b7174277",
+   "lines": 1672,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "UIPresentation.lua",
+   "sha256": "0bad507530c5393299b74a74f1c7829f192b6b5aa82aa74258b8b060913613c4",
+   "lines": 715,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "UpgradeChoiceData.lua",
+   "sha256": "2ef90d95e9051d21968675f064e1d5fe6291dffd4cae7d77eb699a5a2a118aee",
+   "lines": 475,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "UpgradeChoiceLogic.lua",
+   "sha256": "07e7a81d5674ecd1d774cec81b4450b6e16f2a9dd315996d786ef71518f95292",
+   "lines": 1624,
+   "roles": [
+    "parsed",
+    "read for line references"
+   ]
+  },
+  {
+   "file": "UpgradeLogic.lua",
+   "sha256": "cc1e8e58fb8af2390c83e66e3728631dd1691bfd3ee1d0be72dcfd03fdec9657",
+   "lines": 870,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "UtilityLogic.lua",
+   "sha256": "781c89117640efcc3984139d9563838b9d23465b319fe287595299ebb6894d15",
+   "lines": 1272,
+   "roles": [
+    "executed by eligibility oracle",
+    "executed by oracle",
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData.lua",
+   "sha256": "93682cbadaa362648a5961ef3776670e48166a7af8b9d54277d46dade0ad3b72",
+   "lines": 1448,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponDataAllies.lua",
+   "sha256": "6fb9dacf96dbf7505957a15881d29209dc52ce4f82825ca2eaa13df9081ab089",
+   "lines": 1160,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponDataEnemies.lua",
+   "sha256": "77cb3c035532ac11205a540d04fa33a5e4dc749f937f3c77c804595980ce5224",
+   "lines": 29,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Automaton.lua",
+   "sha256": "95ea3f1ec03d3d1ef5d197380540f3908bc374e7e873385e3374cce51b2b01a0",
+   "lines": 523,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Axe.lua",
+   "sha256": "438f2b409a26b91bac43d021ce05e8a272de1bf9fbba281982fda263e218fbe0",
+   "lines": 549,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Bloodless.lua",
+   "sha256": "5db7bc64b9ef8f2d9464c1b68c2b3c5bd0fd7ff290d5b7437036fe8b262b2f11",
+   "lines": 548,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_BrokenHearted.lua",
+   "sha256": "de17963e3b5481a1e93bf06f50f1a7c0ca390f0c8e8da9ad67f351ca82bab9ba",
+   "lines": 53,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Carrion.lua",
+   "sha256": "aa0b4240cd4839bdc122252015409122f5dc5846532955c888d3c81e46b14f9c",
+   "lines": 100,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Charybdis.lua",
+   "sha256": "e65e964aa1e55c1700a822128fda96bde1d7fde1596caa30e5f1c56c6a984b5d",
+   "lines": 652,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Chronos.lua",
+   "sha256": "56131c3e903e3ddf016d18509913f64be0a9e58442d1c0d9f61affebaaeac182",
+   "lines": 3807,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Corrupted.lua",
+   "sha256": "5e825c4bd030ca963ea270577e72aaff513f6047f0118bd9cf82c9a7f0de4937",
+   "lines": 269,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Crawler.lua",
+   "sha256": "ce48d9247fb834d8efa6bccfd4c9f036beec9962cb372fdfd7af2aef89c02a8c",
+   "lines": 283,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Dagger.lua",
+   "sha256": "5243f17aa71aa1276ce9652dd6699e0e53ff034265fe246e34551c6cdceab14d",
+   "lines": 455,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Devotion.lua",
+   "sha256": "0f79903d61dd3821602f7ddc4c5f1a10696aad68fc70c2bf2d1e3be74907791b",
+   "lines": 229,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Dragon.lua",
+   "sha256": "1640fba5d64fac2cd15d1b6686e3efe27b15a6845d66ebecbbe3619d8d36d687",
+   "lines": 389,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Drunk.lua",
+   "sha256": "67b2f4b206bb9931dd3a38a16c40f5172e7d9505a1a73fb0be5599e12200e456",
+   "lines": 239,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Eagle.lua",
+   "sha256": "5fb6fdd52a5f28d4b2f54ddbb417d6141c397554d83e9fd2a4a3534eec1ebcac",
+   "lines": 615,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Elemental.lua",
+   "sha256": "833ec5072e48723d7d262f072582d26c451c4803fc74d81cde32499652de0f2f",
+   "lines": 554,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Eris.lua",
+   "sha256": "8e9f3084459152f3e724876ff501c8de7aae73d3ecbe04e01172c7632ad3752f",
+   "lines": 2326,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_FishSwarmer.lua",
+   "sha256": "2ef384b9b6530486d15f003da6824a96edb4017a77ee55a84a30397e328353de",
+   "lines": 106,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Fishman.lua",
+   "sha256": "504626441c751c8f6fcc8ab23a8ccaac792396c35e5cefc750689b5e2c2ecbaf",
+   "lines": 368,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_FogEmitter.lua",
+   "sha256": "4781fff99964d17a6eea859b0f57461ad6b62f6a0168a7f444f12e110739d02e",
+   "lines": 104,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Guard.lua",
+   "sha256": "f6d354b12d616ee321ec0bc5d79b1e943ba1b671c2d6e387127f3e86e6a1af52",
+   "lines": 140,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Harpy.lua",
+   "sha256": "55ca32d8b59deca111cb2b9fc3a716d13a1c6b0840bc209e13768270b120c3aa",
+   "lines": 262,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Hecate.lua",
+   "sha256": "c12762ad8a736855cd92fdfd6a7932ebe559e75b82ca98803951a4b86b291c35",
+   "lines": 1632,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_InfestedCerberus.lua",
+   "sha256": "3adc76dab97bf3efd410a6f28c2a903a656a71b093f345d4a69b1ac868ca7e62",
+   "lines": 2270,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Lamia.lua",
+   "sha256": "c4e631642deecac0fe3f6f0ee6894ffb33c9d8714a0976dc2b00bc88f85f19ea",
+   "lines": 240,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_LightRanged.lua",
+   "sha256": "94cd76e5bf4754c7ad5bc97369888f991230381a9af5595ea5004acecfc8f1f8",
+   "lines": 94,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Lob.lua",
+   "sha256": "ba4c310fd4163af52c697bfb9c03370cc8ab7d5c32a815233bbdd4a425435fd8",
+   "lines": 536,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Lovesick.lua",
+   "sha256": "3a8ffd9adbccdeaeec73aaca05f2ce9d55003da5d4370207abdea3d6d3b0b5a8",
+   "lines": 226,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Lycan.lua",
+   "sha256": "a2208136b180da2d4ddb89e83fbc241682d81cc005d751093a6cc8b86082baef",
+   "lines": 341,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Mage.lua",
+   "sha256": "b20dbb6158cc5782cd23784fd42d5ccd5f45c85910324d5887fb1076c2385998",
+   "lines": 115,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Medea.lua",
+   "sha256": "def49a3efe23d9b02e1deea7bb1cb692373be981d6dc4ca53fda4ca6dc49fc2b",
+   "lines": 315,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Mourner.lua",
+   "sha256": "fa37503c4528cbebac98625d0195cc60c943f66aa046b8093a37d95036050be2",
+   "lines": 158,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Mudman.lua",
+   "sha256": "2aa9ad6f7f41e1654d31ceb53dff0bb957a2f3e09f68f518d22e4da5c2fab14e",
+   "lines": 239,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Polyphemus.lua",
+   "sha256": "d0566c4946f69282abe9c1de6980d9f33acdb9052b48d754922ecd3c4c2e5719",
+   "lines": 1408,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Prometheus.lua",
+   "sha256": "91e7923dd3b3f31fc55bd1750b936c27fb95579f7e27a3ed299fec00f9fb6967",
+   "lines": 2235,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Radiator.lua",
+   "sha256": "3f82a283740dc39c369b7ca1645ceb26aa4506f7ac22c7c66c818b761e49486e",
+   "lines": 119,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Satyr.lua",
+   "sha256": "43fd2f5838d9a5e80f845c7eae7dd123244e9582ebb238c3e163ea59e15330a2",
+   "lines": 1544,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Scimiterror.lua",
+   "sha256": "90fbf65b100e2e692f3271e7ede962a8d8343b3686ea06c638ce2fdf650c70ea",
+   "lines": 189,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Screamer.lua",
+   "sha256": "0bb7e409d3e9f8398957f1db8bcd49583191b097fae027c0f85f226dd578fe6c",
+   "lines": 181,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Scylla.lua",
+   "sha256": "f4b204df0e98a7c9bf47c9222d4466aab6742e0a22607b1e40cf78990dea1611",
+   "lines": 920,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Sheep.lua",
+   "sha256": "00f27938a88d0ed051522889d1afb2a373c29b36ab2a5bd2738f2be8d92efd22",
+   "lines": 172,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_SiegeVines.lua",
+   "sha256": "e92dde6dc9e1ab5f31962c278edb1d2b0ddc9b63743d4de577220399484a3cbb",
+   "lines": 53,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Siren.lua",
+   "sha256": "6907b6c791749d51e8653123e4bca2d65662c1f51707d18fb76514ea45ad8975",
+   "lines": 1699,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Staff.lua",
+   "sha256": "466dd5f6c24085928f4b4dd51f273f9d6fadfd702ba6a324edd287e0bb4397d3",
+   "lines": 560,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Stickler.lua",
+   "sha256": "504d7281796d62682be426fdb28cd5e1298eee875896ae6ebf5aa94077c3e8a2",
+   "lines": 140,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Suit.lua",
+   "sha256": "daae396abe0b017f18a8a21fa69009fb63ce2be33f14a0e2eec7921a8278ce44",
+   "lines": 456,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Swab.lua",
+   "sha256": "90d8621a7938ba64fd1d6a8e9bf7cb74843819aaf77d4286fdff5ed2cc661069",
+   "lines": 78,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Swarmer.lua",
+   "sha256": "f8fc53a298094eb637ee80d08119b8afad664e2b6c05e3f5af4d5cad6f3aa667",
+   "lines": 103,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Talos.lua",
+   "sha256": "577a3709e5371a4ef3e4d2580ef930d23ab35fe729ed54cc56eee02fd67783bb",
+   "lines": 374,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Thug.lua",
+   "sha256": "f54bf3680d6d3fc462b2bd1dbd9e0a74615073ed39147ea02ea6187fa8e49430",
+   "lines": 290,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Torch.lua",
+   "sha256": "d4fe27882cc8a5627e68241ebbee9d70007fa1200bd96a75d584610e01c5dd8a",
+   "lines": 265,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Traps.lua",
+   "sha256": "bc4bfef2d579497491c32e8330a1113965531c9d41ca15d87b3c79088936e026",
+   "lines": 1594,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Treant.lua",
+   "sha256": "2d41f4fcddd2b4398c3a31ce8753e402501ba38d3b7e5e59fbf3749db8da9910",
+   "lines": 490,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Turtle.lua",
+   "sha256": "0e930875201655fcc8dcb1d215c608d62ec3dea7bd3a92583cd3129507a67d26",
+   "lines": 193,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Vampire.lua",
+   "sha256": "66946d9eebd455da44502fa7d03e0015ebb55118fe4aca306ba246faddef35ef",
+   "lines": 312,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_WaterElemental.lua",
+   "sha256": "1e1029d32a9711fdb4a1dcad14b0b948f3db25e77533ee0b5e39908affa6b662",
+   "lines": 126,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_WaterUnit.lua",
+   "sha256": "15bf71995b88a60282dfb7f21a917f6e29b3085ab35fe9f4cc3f35c85549f963",
+   "lines": 408,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Zagreus.lua",
+   "sha256": "8fe9c701b219a08bf729bd43ce4f5f585c0269cb074dbf6f00d2dd72c7f76e17",
+   "lines": 735,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponData_Zombie.lua",
+   "sha256": "c8b14fdee7e6449d8b10ae62624acf1f4a6c6c2647ad8d1724e8a8887a5afc2a",
+   "lines": 674,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponLogic.lua",
+   "sha256": "63921ed2c03e169b461b793a553524af1804385c54f783e9a4bfb6ebedfbe6f7",
+   "lines": 2998,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponPresentation.lua",
+   "sha256": "4a296415829b473cf216ec1b102b3943635304cb0295e307fe40fc0d09d1d7af",
+   "lines": 147,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponSets.lua",
+   "sha256": "f468f32d062adb5e1091a9be1845bf4ff013d870d90c3ee81277ef4466cb4e83",
+   "lines": 487,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponShopData.lua",
+   "sha256": "d7e7f8eec088da86962e8355eb514c4e83188cf1a6fe849c4ad3236a24298e46",
+   "lines": 4558,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponShopLogic.lua",
+   "sha256": "3a0b47260e29e8f10fd3abe6b683047687448081dadd704a8ca5a9495bd6c9a9",
+   "lines": 1159,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponShopPresentation.lua",
+   "sha256": "02a11bb6ed46e013acba6f755ab5ed7417b29f1580b8acec2e691f548c0225d1",
+   "lines": 534,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponUpgradeData.lua",
+   "sha256": "a9b87221ef8f56cc4166e62837a431dc050ed368d79c23c8ebb3f35e40c2bdd9",
+   "lines": 860,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WeaponUpgradeLogic.lua",
+   "sha256": "023271aab24f3f12dd76f5ccbece3175be7ae9e22fd72c07c4e38d4aaaf1f8d9",
+   "lines": 521,
+   "roles": [
+    "parsed"
+   ]
+  },
+  {
+   "file": "WorldUpgradeData.lua",
+   "sha256": "00e93986beef84c44e9651e34c8516856418a52a2356ca56710d5ba44fac39d8",
+   "lines": 4006,
+   "roles": [
+    "parsed"
+   ]
+  }
+ ]
+}

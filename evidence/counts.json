@@ -1,0 +1,41 @@
+{
+ "god_loot_tables": [
+  "AphroditeUpgrade",
+  "ApolloUpgrade",
+  "AresUpgrade",
+  "DemeterUpgrade",
+  "HephaestusUpgrade",
+  "HeraUpgrade",
+  "HestiaUpgrade",
+  "PoseidonUpgrade",
+  "ZeusUpgrade"
+ ],
+ "offered_god_boons": 163,
+ "missing_trait_data": [],
+ "with_trait_requirement_rule": 73,
+ "with_game_state_requirements": {
+  "raw_dump": 22,
+  "after_merge": 54,
+  "only_after_merge": 32
+ },
+ "gates": {
+  "IsDuoBoon": {
+   "raw_dump": 0,
+   "after_merge": 37
+  },
+  "IsElementalTrait": {
+   "raw_dump": 0,
+   "after_merge": 9
+  },
+  "IsLegacyTrait": {
+   "raw_dump": 0,
+   "after_merge": 8
+  },
+  "BlockOfferIfPreviouslyPicked": {
+   "raw_dump": 3,
+   "after_merge": 3
+  }
+ },
+ "trait_entries": 651,
+ "trait_requirement_rules": 78
+}

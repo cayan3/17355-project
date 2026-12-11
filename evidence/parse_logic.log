@@ -1,0 +1,2 @@
+{"glob": "*Logic*.lua", "timeout_seconds": 90.0, "files": 73, "lines": 87856, "counts": {"ok": 73}}
+exit=0

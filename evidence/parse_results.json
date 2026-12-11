@@ -1,0 +1,524 @@
+{
+ "summary": {
+  "glob": "*Logic*.lua",
+  "timeout_seconds": 90.0,
+  "files": 73,
+  "lines": 87856,
+  "counts": {
+   "ok": 73
+  }
+ },
+ "results": [
+  {
+   "file": "AchievementLogic.lua",
+   "sha256": "057e0bd8b4f7d7270740ec8c7470c6b5dcbe2d232c6bc7789a4d018ad6516529",
+   "lines": 56,
+   "seconds": 0.16,
+   "status": "ok"
+  },
+  {
+   "file": "AmmoLogic.lua",
+   "sha256": "83a0aac5c994afe9b338ee9fb5d876436996a7dcf63640a7f11ef2ff90a7482b",
+   "lines": 65,
+   "seconds": 0.18,
+   "status": "ok"
+  },
+  {
+   "file": "AudioLogic.lua",
+   "sha256": "24f1a827d15310fddb8bf551fde255537bd7d42242c1d094bb0931189b56a62b",
+   "lines": 1369,
+   "seconds": 0.42,
+   "status": "ok"
+  },
+  {
+   "file": "BadgeLogic.lua",
+   "sha256": "c4ca8c49efe883c7b2da487f54966c75142cc97e7335821816f7cd0a6422c484",
+   "lines": 66,
+   "seconds": 0.17,
+   "status": "ok"
+  },
+  {
+   "file": "BiomeStateLogic.lua",
+   "sha256": "14def8a4899b9dff93c35d75151bdc7013da0bc7745fb216397652cabfcfdb8e",
+   "lines": 101,
+   "seconds": 0.17,
+   "status": "ok"
+  },
+  {
+   "file": "BoonInfoLogic.lua",
+   "sha256": "8c15dee531e00ae64c4643e094698b5d89d6eab53c29fd22fd782c8b72e1397e",
+   "lines": 856,
+   "seconds": 0.37,
+   "status": "ok"
+  },
+  {
+   "file": "BountyLogic.lua",
+   "sha256": "ce7b7a9dd00f829995f6a4dad245d0d9d7a8a914adaf766fb048506243d508d2",
+   "lines": 807,
+   "seconds": 0.35,
+   "status": "ok"
+  },
+  {
+   "file": "CodexLogic.lua",
+   "sha256": "5a17e07d3716a09896646e812a18572476930a0dba171f0193a627844acfd7e8",
+   "lines": 1151,
+   "seconds": 0.41,
+   "status": "ok"
+  },
+  {
+   "file": "CombatLogic.lua",
+   "sha256": "7943650ee3cb38527a72ba616ce751ee0f033643eb10b8a07bf85b35c892962b",
+   "lines": 5310,
+   "seconds": 1.74,
+   "status": "ok"
+  },
+  {
+   "file": "CosmeticsLogic.lua",
+   "sha256": "b148dcc685c5eddcf284149fa739fef0802196d6668d0f3730b2f6759c0a5e57",
+   "lines": 647,
+   "seconds": 0.28,
+   "status": "ok"
+  },
+  {
+   "file": "CostumeLogic.lua",
+   "sha256": "13bc6918e904db86c9da5072c69d02fd76e3f583e3e3688231fae7c86f847c40",
+   "lines": 226,
+   "seconds": 0.17,
+   "status": "ok"
+  },
+  {
+   "file": "DeathLoopLogic.lua",
+   "sha256": "fa778f056d53890439555846b1c8632e1ce4eeb3b489e118bc2b94bd8f8b4838",
+   "lines": 785,
+   "seconds": 0.27,
+   "status": "ok"
+  },
+  {
+   "file": "DreamRunLogic.lua",
+   "sha256": "9ef8f27cd8c3d6dc29c2b8f710395776bf600ea13e9c5c08e620dd83ed1e37da",
+   "lines": 110,
+   "seconds": 0.14,
+   "status": "ok"
+  },
+  {
+   "file": "EffectLogic.lua",
+   "sha256": "0890d2e21b48df9f114a114b287a982aee1761b0f8a5f601ef7d186e60493c5e",
+   "lines": 1474,
+   "seconds": 0.43,
+   "status": "ok"
+  },
+  {
+   "file": "ElementalPromptScreenLogic.lua",
+   "sha256": "75bb117e5215ad34d068c48c28645da381a819c1f943d888830e7f4e2e9079aa",
+   "lines": 33,
+   "seconds": 0.12,
+   "status": "ok"
+  },
+  {
+   "file": "EncounterLogic.lua",
+   "sha256": "d8f311c081b4f02a893c70441f89c53a26198852df1a915f97b7c835f4072223",
+   "lines": 3007,
+   "seconds": 0.73,
+   "status": "ok"
+  },
+  {
+   "file": "EnemyAILogic.lua",
+   "sha256": "7c663499a13fd3531e751ec4f61fb47d719a8a0569cfbd7b90a9d70bf1ad2647",
+   "lines": 6874,
+   "seconds": 1.64,
+   "status": "ok"
+  },
+  {
+   "file": "EventLogic.lua",
+   "sha256": "94f0cc50e81d4d5cb1c9440942a80669a1015a278cc331ee1c00e0bff691aec8",
+   "lines": 1937,
+   "seconds": 0.55,
+   "status": "ok"
+  },
+  {
+   "file": "FamiliarCostumeLogic.lua",
+   "sha256": "3c8ff6e5330abf5ef9f489ce187c038ad157a5cb27227e817dcb725a8ff560b6",
+   "lines": 257,
+   "seconds": 0.17,
+   "status": "ok"
+  },
+  {
+   "file": "FamiliarLogic.lua",
+   "sha256": "97f62d6815c55c89aa55129f582c07855d3821768c2534853cdc1b182fff25ae",
+   "lines": 1234,
+   "seconds": 0.4,
+   "status": "ok"
+  },
+  {
+   "file": "FamiliarShopLogic.lua",
+   "sha256": "7669f18a5906f156aeab2d6206d7716fa58d29a98d4d3beb8c7f872b55212eff",
+   "lines": 453,
+   "seconds": 0.25,
+   "status": "ok"
+  },
+  {
+   "file": "GameStatsLogic.lua",
+   "sha256": "f42ac8081306448e3e6a880e9eea4195dbd4bdf3dc652355b6a9433d6d97c016",
+   "lines": 460,
+   "seconds": 0.24,
+   "status": "ok"
+  },
+  {
+   "file": "GardenLogic.lua",
+   "sha256": "b5203e62b181584880ff3dc6aef510c3042df8c43f5957f82b8e191af68f82fd",
+   "lines": 187,
+   "seconds": 0.17,
+   "status": "ok"
+  },
+  {
+   "file": "GhostAdminLogic.lua",
+   "sha256": "c0344bbdacfae2eb5e8711b9da36cd70869415da209124e39fa7813dab6a5cf3",
+   "lines": 772,
+   "seconds": 0.31,
+   "status": "ok"
+  },
+  {
+   "file": "GhostLogic.lua",
+   "sha256": "4d71791ccc57b1e6ba00145f864fb1fc1bdfdf95cd15e6d3e8112f762630063b",
+   "lines": 210,
+   "seconds": 0.2,
+   "status": "ok"
+  },
+  {
+   "file": "GiftLogic.lua",
+   "sha256": "b08efe43b6beb0f5bf621af8937e2cccdead8e46eca8cfd00d2d00150bbb3964",
+   "lines": 429,
+   "seconds": 0.31,
+   "status": "ok"
+  },
+  {
+   "file": "HUDLogic.lua",
+   "sha256": "d52022d6db02823848136f2ea651cba57904b72b35741038952e011621504ffb",
+   "lines": 1901,
+   "seconds": 0.54,
+   "status": "ok"
+  },
+  {
+   "file": "HarvestLogic.lua",
+   "sha256": "3c92e790a5e585769e88ecd4dd3d37c9f73b6129532640fe5cfbebf781987b70",
+   "lines": 1215,
+   "seconds": 0.39,
+   "status": "ok"
+  },
+  {
+   "file": "HealthLogic.lua",
+   "sha256": "0f943787a78b4da95123409854a772ec6ea1fa29f4a509240020a606ba84655a",
+   "lines": 117,
+   "seconds": 0.16,
+   "status": "ok"
+  },
+  {
+   "file": "InteractLogic.lua",
+   "sha256": "da50cb72bcf80855de627930a0745f21abca22c4744a5ffb53c21553f9e7b584",
+   "lines": 1624,
+   "seconds": 0.52,
+   "status": "ok"
+  },
+  {
+   "file": "KeepsakeLogic.lua",
+   "sha256": "35137290593556b6a360861ca437f28ad363df59563300519b25c0e082b9790b",
+   "lines": 1404,
+   "seconds": 0.5,
+   "status": "ok"
+  },
+  {
+   "file": "LocalizationLogic.lua",
+   "sha256": "5768156bd95e7fa729e1c0c1ec37052944d4c1ec346157ff71df60f89e3d7938",
+   "lines": 78,
+   "seconds": 0.13,
+   "status": "ok"
+  },
+  {
+   "file": "MailboxLogic.lua",
+   "sha256": "26944d13055a0c5af70315d0b329ff13a8a7852fcdec1ed6432b56cbaab37bee",
+   "lines": 486,
+   "seconds": 0.25,
+   "status": "ok"
+  },
+  {
+   "file": "ManaLogic.lua",
+   "sha256": "4a8c46b75971085c1334957aafe6cc47a123007e29974870058a14944fd83d9a",
+   "lines": 588,
+   "seconds": 0.29,
+   "status": "ok"
+  },
+  {
+   "file": "MarketLogic.lua",
+   "sha256": "bd4c6e70b99bf4a8a3625f83580ebc9a567f36a0f78364ff003afcd4cd8007d2",
+   "lines": 778,
+   "seconds": 0.34,
+   "status": "ok"
+  },
+  {
+   "file": "MarketPromptScreenLogic.lua",
+   "sha256": "85c552198ad75eb0c57054a95a309fd78bbe1a5f1d69457efc76529282523ff0",
+   "lines": 49,
+   "seconds": 0.14,
+   "status": "ok"
+  },
+  {
+   "file": "MetaUpgradeCardPromptScreenLogic.lua",
+   "sha256": "a93c8ea9300ac14c9ead10fbd75ff52cdf4eabf34db23ecf0f318cbf774539be",
+   "lines": 136,
+   "seconds": 0.16,
+   "status": "ok"
+  },
+  {
+   "file": "MetaUpgradeCardScreenLogic.lua",
+   "sha256": "228ad33a9ef71af6142109afd6105c3b599759ee600df12dd638ba2b33f41752",
+   "lines": 2019,
+   "seconds": 0.68,
+   "status": "ok"
+  },
+  {
+   "file": "MetaUpgradeCardUpgradeScreenLogic.lua",
+   "sha256": "d65be170cf0dcc4c2010139895b877dd2b21a01e21b05251ebf2b791e8ea1eaa",
+   "lines": 402,
+   "seconds": 0.28,
+   "status": "ok"
+  },
+  {
+   "file": "MetaUpgradeLogic.lua",
+   "sha256": "baef38ab67722b48d54422f551e54fb5fefb861e5a1ce7b39c98852015f4ea27",
+   "lines": 714,
+   "seconds": 0.34,
+   "status": "ok"
+  },
+  {
+   "file": "MusicPlayerLogic.lua",
+   "sha256": "5047e8416c09809b086a1514a56fd32c64b4fdddb1384ba7802b4350a46cbe2a",
+   "lines": 410,
+   "seconds": 0.26,
+   "status": "ok"
+  },
+  {
+   "file": "NarrativeLogic.lua",
+   "sha256": "fca2790a6104fb2f28e625fe4c8bb0dfb2cdeb4d5f93cf82842019c6d184f02c",
+   "lines": 1129,
+   "seconds": 0.41,
+   "status": "ok"
+  },
+  {
+   "file": "ObjectiveLogic.lua",
+   "sha256": "4c5cc854f2d41ee8f677f2b41fd7a4761b85d83ba7727da71597f0686c4bcd6c",
+   "lines": 389,
+   "seconds": 0.23,
+   "status": "ok"
+  },
+  {
+   "file": "PatchLogic.lua",
+   "sha256": "2b907595fc188ab0f6b046508ceb1f610ab7bde9fa565eee7a397ed68678d612",
+   "lines": 1667,
+   "seconds": 0.48,
+   "status": "ok"
+  },
+  {
+   "file": "PowersLogic.lua",
+   "sha256": "285e31da5d73e83a4f2636c9b88ca242f408479fbfb67581d0630f41f73457e0",
+   "lines": 6748,
+   "seconds": 1.77,
+   "status": "ok"
+  },
+  {
+   "file": "QuestLogLogic.lua",
+   "sha256": "0dff8cb49c54715ffe13c1c2986553087688e9dbd2aec3fa1fe61943ba91c254",
+   "lines": 765,
+   "seconds": 0.33,
+   "status": "ok"
+  },
+  {
+   "file": "RandomLogic.lua",
+   "sha256": "58080694c3ee2a228b01acc13a459a3a675801f24b61a9d0ab0609e60ed8485e",
+   "lines": 139,
+   "seconds": 0.15,
+   "status": "ok"
+  },
+  {
+   "file": "RequirementsLogic.lua",
+   "sha256": "ac0a0de3d4974c291343d78a28ac6a82a74e9e1d64856b0e6aa3c9b15cd78a6d",
+   "lines": 1263,
+   "seconds": 0.32,
+   "status": "ok"
+  },
+  {
+   "file": "ResourceLogic.lua",
+   "sha256": "809bdf80b277179d45c420ec3873eebc36e7aca5f3e30d79ad4df01ddf8f82a0",
+   "lines": 1143,
+   "seconds": 0.43,
+   "status": "ok"
+  },
+  {
+   "file": "RewardLogic.lua",
+   "sha256": "dd1a774eb8a489d27729927ca57db352f1a6449cd06be8e23797461be26cc4e4",
+   "lines": 533,
+   "seconds": 0.25,
+   "status": "ok"
+  },
+  {
+   "file": "RoomLogic.lua",
+   "sha256": "affb8ee3dc2806e1b9a1a5f8f8c3616f9d2010f267e58f175095f5c16e072d5b",
+   "lines": 6019,
+   "seconds": 1.42,
+   "status": "ok"
+  },
+  {
+   "file": "RunClearLogic.lua",
+   "sha256": "eaa05dc16b77814bce3abf2ea5beb945567e960e719233f1a943b9d7b790da47",
+   "lines": 266,
+   "seconds": 0.21,
+   "status": "ok"
+  },
+  {
+   "file": "RunHistoryLogic.lua",
+   "sha256": "598241adbe261e6e1bfad703b529c7c8bf6005f51ffdd70e22a3eac54a10fa1e",
+   "lines": 970,
+   "seconds": 0.37,
+   "status": "ok"
+  },
+  {
+   "file": "RunLogic.lua",
+   "sha256": "6598c86db8e1b3c7da74215665f0a0d4cf67d4a531323b489f6a3ce575d8c06a",
+   "lines": 2794,
+   "seconds": 0.69,
+   "status": "ok"
+  },
+  {
+   "file": "SaveLogic.lua",
+   "sha256": "2d85b8c7c69c295fa8663f2a7c81ba5db65bdf13d7daf41b03e3891a93932313",
+   "lines": 483,
+   "seconds": 0.21,
+   "status": "ok"
+  },
+  {
+   "file": "SellTraitLogic.lua",
+   "sha256": "718607362bd632520c0fb59aaf16b58e3157d12ba6b6869ae25b04c26d5f9ceb",
+   "lines": 463,
+   "seconds": 0.25,
+   "status": "ok"
+  },
+  {
+   "file": "ShrineLogic.lua",
+   "sha256": "652e4974de790428fdd3a11a44eb25a37c664f0fa5ef66fa06083fb0a0548ca2",
+   "lines": 963,
+   "seconds": 0.34,
+   "status": "ok"
+  },
+  {
+   "file": "SpellLogic.lua",
+   "sha256": "83892aca4255a8499fb153851fb729568f1554c9d29386ebc05a45afbc0289c3",
+   "lines": 2867,
+   "seconds": 0.85,
+   "status": "ok"
+  },
+  {
+   "file": "SpellScreenLogic.lua",
+   "sha256": "fe51b1ccd7719620aba162165191876039cef5c0369132b83454088a15f381a6",
+   "lines": 403,
+   "seconds": 0.23,
+   "status": "ok"
+  },
+  {
+   "file": "StoreLogic.lua",
+   "sha256": "7ee09ca5bb7a8c3928702bcc1fcdf67cb91cd23b0d49eed7acf799917048206c",
+   "lines": 1433,
+   "seconds": 0.49,
+   "status": "ok"
+  },
+  {
+   "file": "StoryResetLogic.lua",
+   "sha256": "f4eed0fa0c103c187b842207a81f0e59f6e795a74884d612a46305eab161d4d3",
+   "lines": 192,
+   "seconds": 0.16,
+   "status": "ok"
+  },
+  {
+   "file": "SurfaceShopLogic.lua",
+   "sha256": "3220259d9d49935b50c5306e9443952676ab279cc86d0cc8c8fa3171e163e344",
+   "lines": 627,
+   "seconds": 0.29,
+   "status": "ok"
+  },
+  {
+   "file": "TalentScreenLogic.lua",
+   "sha256": "3fe9295176011190a8d3a36a707eed46882105838301c6770bb26e50889862aa",
+   "lines": 593,
+   "seconds": 0.33,
+   "status": "ok"
+  },
+  {
+   "file": "TradeLogic.lua",
+   "sha256": "12efa6598e8e91d1ccb8cce58308acef4b968bb72df6317dcff500963c6d77c3",
+   "lines": 250,
+   "seconds": 0.21,
+   "status": "ok"
+  },
+  {
+   "file": "TraitLogic.lua",
+   "sha256": "268c08251c8b05c6a26ca4f6f9642ea6c6a0314c62fc194dd853d96372b53c5e",
+   "lines": 3165,
+   "seconds": 0.8,
+   "status": "ok"
+  },
+  {
+   "file": "TraitTrayLogic.lua",
+   "sha256": "76b547fe5c719fafe8ed3e609593d986648b2ccfd1b93be955112fe685b13519",
+   "lines": 1679,
+   "seconds": 0.52,
+   "status": "ok"
+  },
+  {
+   "file": "UILogic.lua",
+   "sha256": "6c01d52bc94c6018e392b0e40ce758c013b2788af805daba2552ad28b7174277",
+   "lines": 1672,
+   "seconds": 0.54,
+   "status": "ok"
+  },
+  {
+   "file": "UpgradeChoiceLogic.lua",
+   "sha256": "07e7a81d5674ecd1d774cec81b4450b6e16f2a9dd315996d786ef71518f95292",
+   "lines": 1624,
+   "seconds": 0.5,
+   "status": "ok"
+  },
+  {
+   "file": "UpgradeLogic.lua",
+   "sha256": "cc1e8e58fb8af2390c83e66e3728631dd1691bfd3ee1d0be72dcfd03fdec9657",
+   "lines": 870,
+   "seconds": 0.31,
+   "status": "ok"
+  },
+  {
+   "file": "UtilityLogic.lua",
+   "sha256": "781c89117640efcc3984139d9563838b9d23465b319fe287595299ebb6894d15",
+   "lines": 1272,
+   "seconds": 0.29,
+   "status": "ok"
+  },
+  {
+   "file": "WeaponLogic.lua",
+   "sha256": "63921ed2c03e169b461b793a553524af1804385c54f783e9a4bfb6ebedfbe6f7",
+   "lines": 2998,
+   "seconds": 1.04,
+   "status": "ok"
+  },
+  {
+   "file": "WeaponShopLogic.lua",
+   "sha256": "3a0b47260e29e8f10fd3abe6b683047687448081dadd704a8ca5a9495bd6c9a9",
+   "lines": 1159,
+   "seconds": 0.39,
+   "status": "ok"
+  },
+  {
+   "file": "WeaponUpgradeLogic.lua",
+   "sha256": "023271aab24f3f12dd76f5ccbece3175be7ae9e22fd72c07c4e38d4aaaf1f8d9",
+   "lines": 521,
+   "seconds": 0.27,
+   "status": "ok"
+  }
+ ]
+}

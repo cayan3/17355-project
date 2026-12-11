@@ -1,0 +1,1878 @@
+{
+ "meta": {
+  "offered_boons": 163,
+  "rules": 78,
+  "rules_for_offered": 73,
+  "satisfiable_offers": 163
+ },
+ "checks": {
+  "vacuous": {
+   "title": "Vacuous gates and clauses",
+   "findings": [
+    {
+     "subject": "LegacyGameStateRequirements",
+     "boons": [
+      "AphroditeSprintBoon",
+      "BoonGrowthBoon",
+      "DoubleBoltBoon",
+      "EncounterStartOffenseBuffBoon",
+      "HealthRewardBonusBoon",
+      "RoomRewardBonusBoon",
+      "WeakPotencyBoon",
+      "WeakVulnerabilityBoon"
+     ],
+     "detail": "every clause is empty, so the IsLegacyTrait gate passes for all 8 boons that carry it",
+     "cite": "TraitData.lua:716",
+     "hand_check": "TraitData.lua: the gate holds one table whose only clause (PathTrue on GameState.TextLinesRecord.PoseidonLegacyBoonIntro01) is commented out. The 8 boons get IsLegacyTrait only through InheritFrom LegacyTrait (TraitData.lua ~892). IsTraitEligible still calls IsGameStateEligible on it (RunLogic.lua ~110), and an empty clause falls through every branch of the clause loop (RequirementsLogic.lua ~118-680)."
+    }
+   ],
+   "hand_check": null
+  },
+  "dead_kind": {
+   "title": "Rule kinds no shipped rule uses",
+   "findings": [
+    {
+     "subject": "TwoOf",
+     "detail": "used by 0 of 78 rules (OneOf 32, OneFromEachSet 46)",
+     "cite": "RunLogic.lua:68",
+     "hand_check": "RunLogic.lua: HasTraitRequirements has a TwoOf branch; no TraitRequirements entry in TraitData.lua sets TwoOf, and RunData.lua's load-time additions only create OneOf."
+    }
+   ],
+   "hand_check": null
+  },
+  "undefined": {
+   "title": "References to undefined traits",
+   "findings": [],
+   "hand_check": null
+  },
+  "duplicates": {
+   "title": "Duplicate names within one list",
+   "findings": [],
+   "hand_check": null
+  },
+  "self_reference": {
+   "title": "Rules that list their own trait",
+   "findings": [
+    {
+     "subject": "ChaosLastStandBlessing",
+     "detail": "OneOf names ChaosLastStandBlessing itself; held traits are never offered again, so that entry can never help",
+     "cite": "TraitData.lua:156",
+     "hand_check": "TraitData.lua: the rule's OneOf is LootData.TrialUpgrade.PermanentTraits (the Chaos blessing list, read at load time), which includes ChaosLastStandBlessing itself. GetEligibleUpgrades drops traits the hero already holds (UpgradeChoiceLogic.lua ~925), so that entry never helps; the other blessings in the list still can."
+    }
+   ],
+   "hand_check": null
+  },
+  "label_mismatch": {
+   "title": "Rules tagged TwoOf at load time but checked as OneFromEachSet (the tag is never read)",
+   "findings": [
+    {
+     "subject": "InstantRootKill",
+     "detail": "labelled TwoOf; checked as one from each of 3 sets of 3",
+     "cite": "TraitData.lua:165",
+     "hand_check": "RunData.lua: inside `elseif linkedData.OneFromEachSet`, Type is overwritten with \"TwoOf\" when TableLength is 3 and the three sets have equal length; HasTraitRequirements (RunLogic.lua ~79) still requires one trait from each set. The tag is written to ScreenData.BoonInfo.TraitRequirementsDictionary, which nothing reads: outside BoonInfoData.lua (where it is declared) and RunData.lua, no file under Content mentions the name, and neither does the game executable. The boon-info screen (BoonInfoLogic.lua ~314-322) and the pin logic (UpgradeChoiceLogic.lua ~1586-1610) read the rule from TraitRequirements and branch on its real kind, so players see the three sets."
+    },
+    {
+     "subject": "WeaponUpgradeBoon",
+     "detail": "labelled TwoOf; checked as one from each of 3 sets of 3",
+     "cite": "TraitData.lua:179",
+     "hand_check": "RunData.lua: inside `elseif linkedData.OneFromEachSet`, Type is overwritten with \"TwoOf\" when TableLength is 3 and the three sets have equal length; HasTraitRequirements (RunLogic.lua ~79) still requires one trait from each set. The tag is written to ScreenData.BoonInfo.TraitRequirementsDictionary, which nothing reads: outside BoonInfoData.lua (where it is declared) and RunData.lua, no file under Content mentions the name, and neither does the game executable. The boon-info screen (BoonInfoLogic.lua ~314-322) and the pin logic (UpgradeChoiceLogic.lua ~1586-1610) read the rule from TraitRequirements and branch on its real kind, so players see the three sets."
+    }
+   ],
+   "cite": "RunData.lua:991",
+   "hand_check": "RunData.lua: inside `elseif linkedData.OneFromEachSet`, Type is overwritten with \"TwoOf\" when TableLength is 3 and the three sets have equal length; HasTraitRequirements (RunLogic.lua ~79) still requires one trait from each set. The tag is written to ScreenData.BoonInfo.TraitRequirementsDictionary, which nothing reads: outside BoonInfoData.lua (where it is declared) and RunData.lua, no file under Content mentions the name, and neither does the game executable. The boon-info screen (BoonInfoLogic.lua ~314-322) and the pin logic (UpgradeChoiceLogic.lua ~1586-1610) read the rule from TraitRequirements and branch on its real kind, so players see the three sets."
+  },
+  "unsatisfiable": {
+   "title": "Offer conditions that can never hold",
+   "findings": [],
+   "opaque_assumed_true": [
+    "BoonDecayBoon",
+    "BoonGrowthBoon",
+    "GoodStuffBoon"
+   ],
+   "witnesses": {
+    "AllCloseBoon": {
+     "held": [
+      "AphroditeSpecialBoon",
+      "PoseidonCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "AllElementalBoon": {
+     "held": [
+      "BoonDecayBoon",
+      "DamageSharePotencyBoon",
+      "HeraCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "AloneDamageBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "AmplifyConeBoon": {
+     "held": [
+      "EncounterStartOffenseBuffBoon",
+      "PoseidonExCastBoon",
+      "PoseidonSpecialBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "AntiArmorBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "AphroditeCastBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "AphroditeManaBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "AphroditeSpecialBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "AphroditeSprintBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "AphroditeWeaponBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "ApolloBlindBoon": {
+     "held": [
+      "ApolloCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "ApolloCastAreaBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "ApolloCastBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "ApolloExCastBoon": {
+     "held": [
+      "AphroditeCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "ApolloManaBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "ApolloRetaliateBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "ApolloSecondStageCastBoon": {
+     "held": [
+      "ApolloExCastBoon",
+      "ZeusCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "ApolloSpecialBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "ApolloSprintBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "ApolloWeaponBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "AresCastBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "AresExCastBoon": {
+     "held": [
+      "AphroditeCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "AresManaBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "AresSpecialBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "AresSprintBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "AresStatusDoubleDamageBoon": {
+     "held": [
+      "AresSpecialBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "AresWeaponBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "ArmorBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "AutoRevengeBoon": {
+     "held": [
+      "ApolloRetaliateBoon",
+      "AresSpecialBoon",
+      "ZeusCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "BlindChanceBoon": {
+     "held": [
+      "ApolloWeaponBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "BlindClearBoon": {
+     "held": [
+      "ApolloCastBoon",
+      "HephaestusSpecialBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "BloodDropRevengeBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "BloodManaBurstBoon": {
+     "held": [
+      "AphroditeCastBoon",
+      "AresManaBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "BloodRetentionBoon": {
+     "held": [
+      "AresManaBoon",
+      "HeraCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "BoltRetaliateBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "BoonDecayBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "BoonGrowthBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "BurnArmorBoon": {
+     "held": [
+      "HestiaCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "BurnConsumeBoon": {
+     "held": [
+      "DemeterCastBoon",
+      "HestiaCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "BurnExplodeBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "BurnRefreshBoon": {
+     "held": [
+      "AphroditeCastBoon",
+      "HestiaCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "BurnSprintBoon": {
+     "held": [
+      "BurnArmorBoon",
+      "CastProjectileBoon",
+      "HestiaCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "BurnStackBoon": {
+     "held": [
+      "HestiaCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "CastAnywhereBoon": {
+     "held": [
+      "AphroditeCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "CastAttachBoon": {
+     "held": [
+      "AphroditeCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "CastNovaBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "CastProjectileBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "CharmCrowdBoon": {
+     "held": [
+      "AphroditeCastBoon",
+      "HeraCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "ClearRootBoon": {
+     "held": [
+      "DemeterCastBoon",
+      "HephaestusSpecialBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "CommonGlobalDamageBoon": {
+     "held": [],
+     "paths": {
+      "CurrentRun.Hero.GodBoonRarities.Common": -1
+     },
+     "rule": false
+    },
+    "CoverRegenerationBoon": {
+     "held": [
+      "ApolloCastBoon",
+      "HestiaCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "DamageSharePotencyBoon": {
+     "held": [
+      "HeraCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "DamageShareRetaliateBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "DemeterCastBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "DemeterManaBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "DemeterSpecialBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "DemeterSprintBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "DemeterWeaponBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "DoorHealToFullBoon": {
+     "held": [
+      "HighHealthOffenseBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "DoubleBloodDropBoon": {
+     "held": [
+      "AresExCastBoon",
+      "AresManaBoon",
+      "AresSpecialBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "DoubleBoltBoon": {
+     "held": [
+      "BoltRetaliateBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "DoubleExManaBoon": {
+     "held": [
+      "ApolloBlindBoon",
+      "ApolloCastBoon",
+      "ApolloSpecialBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "DoubleMassiveAttackBoon": {
+     "held": [
+      "HephaestusSpecialBoon",
+      "HestiaCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "DoubleRewardBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "DoubleSplashBoon": {
+     "held": [
+      "AresCastBoon",
+      "PoseidonSpecialBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "DoubleStrikeChanceBoon": {
+     "held": [
+      "AphroditeWeaponBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "DoubleSwordBoon": {
+     "held": [
+      "ApolloCastBoon",
+      "AresCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "EchoBurnBoon": {
+     "held": [
+      "HestiaCastBoon",
+      "ZeusSpecialBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "EchoExpirationBoon": {
+     "held": [
+      "ZeusSpecialBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "ElementalBaseDamageBoon": {
+     "held": [],
+     "paths": {
+      "GameState.WorldUpgradesAdded.WorldUpgradeElementalBoons": true,
+      "CurrentRun.CurrentRoom.TextLinesRecord.HermesFirstPickUp": false,
+      "CurrentRun.Hero.Elements.Fire": 2
+     },
+     "rule": false
+    },
+    "ElementalDamageBoon": {
+     "held": [],
+     "paths": {
+      "GameState.WorldUpgradesAdded.WorldUpgradeElementalBoons": true,
+      "CurrentRun.CurrentRoom.TextLinesRecord.HermesFirstPickUp": false,
+      "CurrentRun.Hero.Elements.Earth": 2
+     },
+     "rule": false
+    },
+    "ElementalDamageCapBoon": {
+     "held": [],
+     "paths": {
+      "GameState.WorldUpgradesAdded.WorldUpgradeElementalBoons": true,
+      "CurrentRun.CurrentRoom.TextLinesRecord.HermesFirstPickUp": false,
+      "CurrentRun.Hero.Elements.Water": 4
+     },
+     "rule": false
+    },
+    "ElementalDamageFloorBoon": {
+     "held": [],
+     "paths": {
+      "GameState.WorldUpgradesAdded.WorldUpgradeElementalBoons": true,
+      "CurrentRun.CurrentRoom.TextLinesRecord.HermesFirstPickUp": false,
+      "CurrentRun.Hero.Elements.Air": 3
+     },
+     "rule": false
+    },
+    "ElementalDodgeBoon": {
+     "held": [],
+     "paths": {
+      "GameState.WorldUpgradesAdded.WorldUpgradeElementalBoons": true,
+      "CurrentRun.CurrentRoom.TextLinesRecord.HermesFirstPickUp": false,
+      "CurrentRun.Hero.Elements.Air": 2
+     },
+     "rule": false
+    },
+    "ElementalHealthBoon": {
+     "held": [],
+     "paths": {
+      "GameState.WorldUpgradesAdded.WorldUpgradeElementalBoons": true,
+      "CurrentRun.CurrentRoom.TextLinesRecord.HermesFirstPickUp": false,
+      "CurrentRun.Hero.Elements.Water": 2
+     },
+     "rule": false
+    },
+    "ElementalOlympianDamageBoon": {
+     "held": [],
+     "paths": {
+      "GameState.WorldUpgradesAdded.WorldUpgradeElementalBoons": true,
+      "CurrentRun.CurrentRoom.TextLinesRecord.HermesFirstPickUp": false,
+      "CurrentRun.Hero.Elements.Earth": 4
+     },
+     "rule": false
+    },
+    "ElementalRallyBoon": {
+     "held": [],
+     "paths": {
+      "GameState.WorldUpgradesAdded.WorldUpgradeElementalBoons": true,
+      "CurrentRun.CurrentRoom.TextLinesRecord.HermesFirstPickUp": false,
+      "CurrentRun.Hero.Elements.Fire": 2
+     },
+     "rule": false
+    },
+    "ElementalRarityUpgradeBoon": {
+     "held": [],
+     "paths": {
+      "GameState.WorldUpgradesAdded.WorldUpgradeElementalBoons": true,
+      "CurrentRun.CurrentRoom.TextLinesRecord.HermesFirstPickUp": false,
+      "CurrentRun.Hero.Elements.Fire": 1,
+      "CurrentRun.Hero.Elements.Earth": 1,
+      "CurrentRun.Hero.Elements.Air": 1,
+      "CurrentRun.Hero.Elements.Water": 1
+     },
+     "rule": false
+    },
+    "EncounterStartDefenseBuffBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "EncounterStartOffenseBuffBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "FireballManaSpecialBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "FireballRendBoon": {
+     "held": [
+      "AresCastBoon",
+      "CastProjectileBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "FocusDamageShaveBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "FocusLightningBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "FocusRawDamageBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "GoodStuffBoon": {
+     "held": [
+      "BoonGrowthBoon",
+      "DemeterCastBoon",
+      "PoseidonCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "HealthRewardBonusBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "HeavyArmorBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "HephaestusCastBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "HephaestusManaBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "HephaestusSpecialBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "HephaestusSprintBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "HephaestusWeaponBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "HeraCastBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "HeraManaBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "HeraSpecialBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "HeraSprintBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "HeraWeaponBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "HestiaCastBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "HestiaManaBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "HestiaSpecialBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "HestiaSprintBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "HestiaWeaponBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "HighHealthOffenseBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "InstantRootKill": {
+     "held": [
+      "BoonGrowthBoon",
+      "CastAttachBoon",
+      "DemeterCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "KeepsakeLevelBoon": {
+     "held": [
+      "DemeterCastBoon",
+      "HeraCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "LightningDebuffGeneratorBoon": {
+     "held": [
+      "FocusLightningBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "LightningVulnerabilityBoon": {
+     "held": [
+      "BoltRetaliateBoon",
+      "PoseidonCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "LinkedDeathDamageBoon": {
+     "held": [
+      "HeraCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "LowHealthLifestealBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "ManaBurstBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "ManaBurstCountBoon": {
+     "held": [
+      "ApolloCastBoon",
+      "ManaBurstBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "ManaRestoreDamageBoon": {
+     "held": [
+      "HeraCastBoon",
+      "HestiaCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "ManaShieldBoon": {
+     "held": [
+      "AntiArmorBoon",
+      "DamageSharePotencyBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "ManaToHealthBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "MassiveCastBoon": {
+     "held": [
+      "HephaestusSpecialBoon",
+      "PoseidonCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "MassiveDamageBoon": {
+     "held": [
+      "HephaestusSpecialBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "MassiveKnockupBoon": {
+     "held": [
+      "HephaestusSpecialBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "MaxHealthDamageBoon": {
+     "held": [
+      "AphroditeManaBoon",
+      "DemeterManaBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "MissingHealthCritBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "MoneyDamageBoon": {
+     "held": [
+      "HeraCastBoon",
+      "OmegaPoseidonProjectileBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "OmegaDelayedDamageBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "OmegaHeraProjectileBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "OmegaPoseidonProjectileBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "OmegaZeroBurnBoon": {
+     "held": [
+      "HestiaCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "PerfectDamageBonusBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "PlantHealthBoon": {
+     "held": [],
+     "paths": {
+      "CurrentRun.CurrentRoom": {},
+      "CurrentRun.ActiveBounty": false,
+      "CurrentRun.IsDreamRun": false,
+      "GameState.WeaponsUnlocked.ToolShovel": true
+     },
+     "rule": false
+    },
+    "PoseidonCastBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "PoseidonExCastBoon": {
+     "held": [
+      "AphroditeCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "PoseidonManaBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "PoseidonSpecialBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "PoseidonSplashSprintBoon": {
+     "held": [
+      "ApolloCastBoon",
+      "PoseidonSprintBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "PoseidonSprintBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "PoseidonStatusBoon": {
+     "held": [
+      "PoseidonSpecialBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "PoseidonWeaponBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "RaiseDeadBoon": {
+     "held": [
+      "ApolloCastBoon",
+      "HeraCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "RandomStatusBoon": {
+     "held": [
+      "AphroditeCastBoon",
+      "AphroditeSpecialBoon",
+      "FocusRawDamageBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "RapidSwordBoon": {
+     "held": [
+      "AresCastBoon",
+      "HephaestusCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "ReboundingSparkBoon": {
+     "held": [
+      "FocusLightningBoon",
+      "HephaestusCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "RendBloodDropBoon": {
+     "held": [
+      "AresManaBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "ReserveManaHitShieldBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "RoomRewardBonusBoon": {
+     "held": [],
+     "paths": {
+      "CurrentRun.CurrentRoom": {}
+     },
+     "rule": false
+    },
+    "RootDurationBoon": {
+     "held": [
+      "DemeterCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "RootStrikeBoon": {
+     "held": [
+      "DemeterCastBoon",
+      "ZeusCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "SelfCastBoon": {
+     "held": [
+      "AresCastBoon",
+      "DemeterCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "SlamManaBurstBoon": {
+     "held": [
+      "AphroditeCastBoon",
+      "HephaestusSpecialBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "SlowExAttackBoon": {
+     "held": [
+      "AphroditeWeaponBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "SpawnCastDamageBoon": {
+     "held": [
+      "AphroditeCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "SpawnKillBoon": {
+     "held": [
+      "BoltRetaliateBoon",
+      "DoubleBoltBoon",
+      "ZeusCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "SprintEchoBoon": {
+     "held": [
+      "AphroditeCastBoon",
+      "ZeusSpecialBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "SteamBoon": {
+     "held": [
+      "CastProjectileBoon",
+      "PoseidonCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "StormSpawnBoon": {
+     "held": [
+      "ApolloCastBoon",
+      "CastNovaBoon"
+     ],
+     "paths": {
+      "CurrentRun.CurrentRoom.ChosenRewardType": "$other"
+     },
+     "rule": true
+    },
+    "SuperSacrificeBoonHera": {
+     "held": [
+      "HeraCastBoon",
+      "ZeusCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.Hero.MetGods.HeraUpgrade": true,
+      "CurrentRun.Hero.MetGods.ZeusUpgrade": true
+     },
+     "rule": true
+    },
+    "SuperSacrificeBoonZeus": {
+     "held": [
+      "HeraCastBoon",
+      "ZeusCastBoon"
+     ],
+     "paths": {
+      "CurrentRun.Hero.MetGods.HeraUpgrade": true,
+      "CurrentRun.Hero.MetGods.ZeusUpgrade": true
+     },
+     "rule": true
+    },
+    "WeakPotencyBoon": {
+     "held": [
+      "AphroditeCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "WeakVulnerabilityBoon": {
+     "held": [
+      "AphroditeCastBoon"
+     ],
+     "paths": {},
+     "rule": true
+    },
+    "WeaponUpgradeBoon": {
+     "held": [
+      "AntiArmorBoon",
+      "ArmorBoon",
+      "HephaestusSpecialBoon"
+     ],
+     "paths": {
+      "GameState.WorldUpgrades.WorldUpgradeWeaponUpgradeSystem": true
+     },
+     "rule": true
+    },
+    "ZeusCastBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "ZeusManaBoltBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "ZeusManaBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "ZeusSpecialBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "ZeusSprintBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    },
+    "ZeusWeaponBoon": {
+     "held": [],
+     "paths": {},
+     "rule": false
+    }
+   },
+   "hand_check": null,
+   "game_replay": {
+    "replayed": 160,
+    "confirmed": 160,
+    "refuted": [],
+    "skipped_opaque": [
+     "BoonDecayBoon",
+     "BoonGrowthBoon",
+     "GoodStuffBoon"
+    ]
+   }
+  },
+  "unmeetable_groups": {
+   "title": "Prerequisite groups no obtainable trait can meet",
+   "findings": [],
+   "hand_check": null
+  },
+  "aliased": {
+   "title": "Prerequisite lists shared between rules (one Lua table)",
+   "findings": [
+    [
+     "BlindClearBoon.OneFromEachSet[1]",
+     "ClearRootBoon.OneFromEachSet[1]",
+     "MassiveCastBoon.OneFromEachSet[2]",
+     "MassiveDamageBoon.OneOf",
+     "MassiveKnockupBoon.OneOf",
+     "SlamManaBurstBoon.OneFromEachSet[2]",
+     "WeaponUpgradeBoon.OneFromEachSet[1]"
+    ],
+    [
+     "BurnArmorBoon.OneOf",
+     "BurnConsumeBoon.OneFromEachSet[2]",
+     "BurnRefreshBoon.OneFromEachSet[1]",
+     "BurnSprintBoon.OneFromEachSet[1]",
+     "BurnStackBoon.OneOf",
+     "EchoBurnBoon.OneFromEachSet[2]",
+     "OmegaZeroBurnBoon.OneOf"
+    ],
+    [
+     "ApolloExCastBoon.OneOf",
+     "AresExCastBoon.OneOf",
+     "CastAnywhereBoon.OneOf",
+     "CastAttachBoon.OneOf",
+     "PoseidonExCastBoon.OneOf",
+     "SpawnCastDamageBoon.OneOf"
+    ],
+    [
+     "BurnConsumeBoon.OneFromEachSet[1]",
+     "ClearRootBoon.OneFromEachSet[2]",
+     "InstantRootKill.OneFromEachSet[1]",
+     "RootDurationBoon.OneOf",
+     "RootStrikeBoon.OneFromEachSet[2]"
+    ],
+    [
+     "BurnRefreshBoon.OneFromEachSet[2]",
+     "CharmCrowdBoon.OneFromEachSet[2]",
+     "RandomStatusBoon.OneFromEachSet[1]",
+     "WeakPotencyBoon.OneOf",
+     "WeakVulnerabilityBoon.OneOf"
+    ],
+    [
+     "AllCloseBoon.OneFromEachSet[1]",
+     "GoodStuffBoon.OneFromEachSet[1]",
+     "MassiveCastBoon.OneFromEachSet[1]",
+     "PoseidonSplashSprintBoon.OneFromEachSet[2]"
+    ],
+    [
+     "AutoRevengeBoon.OneFromEachSet[2]",
+     "RootStrikeBoon.OneFromEachSet[1]",
+     "SpawnKillBoon.OneFromEachSet[1]",
+     "SuperSacrificeBoonZeus.OneFromEachSet[2]"
+    ],
+    [
+     "CharmCrowdBoon.OneFromEachSet[1]",
+     "DamageSharePotencyBoon.OneOf",
+     "LinkedDeathDamageBoon.OneOf",
+     "ManaRestoreDamageBoon.OneFromEachSet[1]"
+    ],
+    [
+     "DoubleSwordBoon.OneFromEachSet[2]",
+     "ManaBurstCountBoon.OneFromEachSet[2]",
+     "PoseidonSplashSprintBoon.OneFromEachSet[1]",
+     "StormSpawnBoon.OneFromEachSet[1]"
+    ],
+    [
+     "AmplifyConeBoon.OneFromEachSet[1]",
+     "DoubleSplashBoon.OneFromEachSet[2]",
+     "PoseidonStatusBoon.OneOf"
+    ],
+    [
+     "ApolloBlindBoon.OneOf",
+     "BlindClearBoon.OneFromEachSet[2]",
+     "CoverRegenerationBoon.OneFromEachSet[1]"
+    ],
+    [
+     "AresStatusDoubleDamageBoon.OneOf",
+     "AutoRevengeBoon.OneFromEachSet[1]",
+     "DoubleBloodDropBoon.OneFromEachSet[1]"
+    ],
+    [
+     "BloodManaBurstBoon.OneFromEachSet[1]",
+     "BloodRetentionBoon.OneFromEachSet[1]",
+     "DoubleBloodDropBoon.OneFromEachSet[2]"
+    ],
+    [
+     "BloodManaBurstBoon.OneFromEachSet[2]",
+     "SlamManaBurstBoon.OneFromEachSet[1]",
+     "SprintEchoBoon.OneFromEachSet[2]"
+    ],
+    [
+     "BloodRetentionBoon.OneFromEachSet[2]",
+     "KeepsakeLevelBoon.OneFromEachSet[2]",
+     "SuperSacrificeBoonHera.OneFromEachSet[1]"
+    ],
+    [
+     "CoverRegenerationBoon.OneFromEachSet[2]",
+     "DoubleMassiveAttackBoon.OneFromEachSet[2]",
+     "ManaRestoreDamageBoon.OneFromEachSet[2]"
+    ],
+    [
+     "EchoBurnBoon.OneFromEachSet[1]",
+     "EchoExpirationBoon.OneOf",
+     "SprintEchoBoon.OneFromEachSet[1]"
+    ],
+    [
+     "GoodStuffBoon.OneFromEachSet[2]",
+     "KeepsakeLevelBoon.OneFromEachSet[1]",
+     "SelfCastBoon.OneFromEachSet[2]"
+    ],
+    [
+     "ChaosLastStandBlessing.OneOf",
+     "ChaosMetaUpgradeCurse.OneOf"
+    ],
+    [
+     "DoubleSplashBoon.OneFromEachSet[1]",
+     "FireballRendBoon.OneFromEachSet[1]"
+    ],
+    [
+     "DoubleStrikeChanceBoon.OneOf",
+     "SlowExAttackBoon.OneOf"
+    ],
+    [
+     "DoubleSwordBoon.OneFromEachSet[1]",
+     "RapidSwordBoon.OneFromEachSet[1]"
+    ],
+    [
+     "LightningVulnerabilityBoon.OneFromEachSet[1]",
+     "SteamBoon.OneFromEachSet[1]"
+    ],
+    [
+     "RapidSwordBoon.OneFromEachSet[2]",
+     "ReboundingSparkBoon.OneFromEachSet[2]"
+    ]
+   ],
+   "rules_with_shared_OneOf": [
+    "ApolloBlindBoon",
+    "ApolloExCastBoon",
+    "AresExCastBoon",
+    "AresStatusDoubleDamageBoon",
+    "BurnArmorBoon",
+    "BurnStackBoon",
+    "CastAnywhereBoon",
+    "CastAttachBoon",
+    "ChaosLastStandBlessing",
+    "ChaosMetaUpgradeCurse",
+    "DamageSharePotencyBoon",
+    "DoubleStrikeChanceBoon",
+    "EchoExpirationBoon",
+    "LinkedDeathDamageBoon",
+    "MassiveDamageBoon",
+    "MassiveKnockupBoon",
+    "OmegaZeroBurnBoon",
+    "PoseidonExCastBoon",
+    "PoseidonStatusBoon",
+    "RootDurationBoon",
+    "SlowExAttackBoon",
+    "SpawnCastDamageBoon",
+    "WeakPotencyBoon",
+    "WeakVulnerabilityBoon"
+   ],
+   "cite": "RunData.lua:1163",
+   "hand_check": "TraitData.lua: lists are written once as shared tables (LinkedTraitData) and reused by name in several rules. RunData.lua ~1161-1163 table.inserts into an existing rule's OneOf in place when it adds spell-talent prerequisites, so an insert into a shared OneOf would reach every rule that shares it. Latent today: none of the rules with a shared OneOf is named in SpellData.lua."
+  },
+  "zero_trap": {
+   "title": "PathTrue / PathFalse uses (0 fails both)",
+   "findings": [
+    {
+     "path": "CurrentRun.ActiveBounty",
+     "PathTrue": [],
+     "PathFalse": [
+      "PlantHealthBoon"
+     ],
+     "both": false
+    },
+    {
+     "path": "CurrentRun.CurrentRoom.TextLinesRecord.HermesFirstPickUp",
+     "PathTrue": [],
+     "PathFalse": [
+      "ElementalGameStateRequirements (gate)"
+     ],
+     "both": false
+    },
+    {
+     "path": "CurrentRun.Hero.MetGods.HeraUpgrade",
+     "PathTrue": [
+      "SuperSacrificeBoonHera",
+      "SuperSacrificeBoonZeus"
+     ],
+     "PathFalse": [],
+     "both": false
+    },
+    {
+     "path": "CurrentRun.Hero.MetGods.ZeusUpgrade",
+     "PathTrue": [
+      "SuperSacrificeBoonHera",
+      "SuperSacrificeBoonZeus"
+     ],
+     "PathFalse": [],
+     "both": false
+    },
+    {
+     "path": "CurrentRun.Hero.TraitDictionary.ApolloExCastBoon",
+     "PathTrue": [
+      "ApolloSecondStageCastBoon"
+     ],
+     "PathFalse": [],
+     "both": false
+    },
+    {
+     "path": "CurrentRun.IsDreamRun",
+     "PathTrue": [],
+     "PathFalse": [
+      "PlantHealthBoon"
+     ],
+     "both": false
+    },
+    {
+     "path": "GameState.WeaponsUnlocked.ToolShovel",
+     "PathTrue": [
+      "PlantHealthBoon"
+     ],
+     "PathFalse": [],
+     "both": false
+    },
+    {
+     "path": "GameState.WorldUpgrades.WorldUpgradeWeaponUpgradeSystem",
+     "PathTrue": [
+      "WeaponUpgradeBoon"
+     ],
+     "PathFalse": [],
+     "both": false
+    },
+    {
+     "path": "GameState.WorldUpgradesAdded.WorldUpgradeElementalBoons",
+     "PathTrue": [
+      "ElementalGameStateRequirements (gate)"
+     ],
+     "PathFalse": [],
+     "both": false
+    }
+   ],
+   "cite": "RequirementsLogic.lua:177 (PathTrue), :141 (PathFalse)",
+   "hand_check": "RequirementsLogic.lua: PathTrue fails on `not value or value == 0`; PathFalse fails on `if value then`, so a stored 0 fails both."
+  },
+  "referenced_not_offered": {
+   "title": "Referenced traits that are not offered god boons (informational)",
+   "findings": [
+    {
+     "subject": "CastLobBoon",
+     "used_by": [
+      "condition of CastAnywhereBoon",
+      "condition of CastProjectileBoon",
+      "condition of SelfCastBoon"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Dionysus.lua:2",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "ChaosCastBlessing",
+     "used_by": [
+      "rule ChaosLastStandBlessing",
+      "rule ChaosMetaUpgradeCurse"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Chaos.lua:102",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "ChaosDoorHealBlessing",
+     "used_by": [
+      "rule ChaosLastStandBlessing",
+      "rule ChaosMetaUpgradeCurse"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Chaos.lua:601",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "ChaosElementalBlessing",
+     "used_by": [
+      "rule ChaosLastStandBlessing",
+      "rule ChaosMetaUpgradeCurse"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Chaos.lua:445",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "ChaosExSpeedBlessing",
+     "used_by": [
+      "rule ChaosLastStandBlessing",
+      "rule ChaosMetaUpgradeCurse"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Chaos.lua:383",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "ChaosHarvestBlessing",
+     "used_by": [
+      "rule ChaosLastStandBlessing",
+      "rule ChaosMetaUpgradeCurse"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Chaos.lua:635",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "ChaosHealthBlessing",
+     "used_by": [
+      "rule ChaosLastStandBlessing",
+      "rule ChaosMetaUpgradeCurse"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Chaos.lua:125",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "ChaosLastStandBlessing",
+     "used_by": [
+      "rule ChaosLastStandBlessing",
+      "rule ChaosMetaUpgradeCurse"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Chaos.lua:261",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "ChaosManaBlessing",
+     "used_by": [
+      "rule ChaosLastStandBlessing",
+      "rule ChaosMetaUpgradeCurse"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Chaos.lua:311",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "ChaosManaCostBlessing",
+     "used_by": [
+      "rule ChaosLastStandBlessing",
+      "rule ChaosMetaUpgradeCurse"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Chaos.lua:491",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "ChaosManaOverTimeBlessing",
+     "used_by": [
+      "rule ChaosLastStandBlessing",
+      "rule ChaosMetaUpgradeCurse"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Chaos.lua:336",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "ChaosMoneyBlessing",
+     "used_by": [
+      "rule ChaosLastStandBlessing",
+      "rule ChaosMetaUpgradeCurse"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Chaos.lua:220",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "ChaosOmegaDamageBlessing",
+     "used_by": [
+      "rule ChaosLastStandBlessing",
+      "rule ChaosMetaUpgradeCurse"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Chaos.lua:679",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "ChaosRarityBlessing",
+     "used_by": [
+      "rule ChaosLastStandBlessing",
+      "rule ChaosMetaUpgradeCurse"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Chaos.lua:172",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "ChaosSpecialBlessing",
+     "used_by": [
+      "rule ChaosLastStandBlessing",
+      "rule ChaosMetaUpgradeCurse"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Chaos.lua:81",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "ChaosSpeedBlessing",
+     "used_by": [
+      "rule ChaosLastStandBlessing",
+      "rule ChaosMetaUpgradeCurse"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Chaos.lua:533",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "ChaosWeaponBlessing",
+     "used_by": [
+      "rule ChaosLastStandBlessing",
+      "rule ChaosMetaUpgradeCurse"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Chaos.lua:61",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "CritBonusBoon",
+     "used_by": [
+      "rule LuckyBoon"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Artemis.lua:166",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "DashOmegaBuffBoon",
+     "used_by": [
+      "rule LuckyBoon"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Artemis.lua:209",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "DodgeChanceBoon",
+     "used_by": [
+      "rule TimeStopLastStandBoon"
+     ],
+     "loot_tables": [
+      "HermesUpgrade.Traits"
+     ],
+     "defined_at": "TraitData_Hermes.lua:216",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "FocusCritBoon",
+     "used_by": [
+      "rule LuckyBoon"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Artemis.lua:410",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "HadesCastProjectileBoon",
+     "used_by": [
+      "condition of CastAnywhereBoon",
+      "condition of CastProjectileBoon",
+      "condition of SelfCastBoon"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Hades.lua:48",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "HermesCastDiscountBoon",
+     "used_by": [
+      "rule TimeStopLastStandBoon"
+     ],
+     "loot_tables": [
+      "HermesUpgrade.Traits"
+     ],
+     "defined_at": "TraitData_Hermes.lua:279",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "HermesSpecialBoon",
+     "used_by": [
+      "rule TimeStopLastStandBoon"
+     ],
+     "loot_tables": [
+      "HermesUpgrade.Traits"
+     ],
+     "defined_at": "TraitData_Hermes.lua:57",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "HermesWeaponBoon",
+     "used_by": [
+      "rule TimeStopLastStandBoon"
+     ],
+     "loot_tables": [
+      "HermesUpgrade.Traits"
+     ],
+     "defined_at": "TraitData_Hermes.lua:3",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "HighHealthCritBoon",
+     "used_by": [
+      "rule LuckyBoon"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Artemis.lua:114",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "InsideCastCritBoon",
+     "used_by": [
+      "rule LuckyBoon"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Artemis.lua:3",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "LuckyBoon",
+     "used_by": [
+      "rule TimeStopLastStandBoon"
+     ],
+     "loot_tables": [
+      "HermesUpgrade.Traits"
+     ],
+     "defined_at": "TraitData_Hermes.lua:621",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "MoneyMultiplierBoon",
+     "used_by": [
+      "rule TimeStopLastStandBoon"
+     ],
+     "loot_tables": [
+      "HermesUpgrade.Traits"
+     ],
+     "defined_at": "TraitData_Hermes.lua:154",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "RestockBoon",
+     "used_by": [
+      "rule TimeStopLastStandBoon"
+     ],
+     "loot_tables": [
+      "HermesUpgrade.Traits"
+     ],
+     "defined_at": "TraitData_Hermes.lua:581",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "SlowProjectileBoon",
+     "used_by": [
+      "rule TimeStopLastStandBoon"
+     ],
+     "loot_tables": [
+      "HermesUpgrade.Traits"
+     ],
+     "defined_at": "TraitData_Hermes.lua:114",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "SorceryCritBoon",
+     "used_by": [
+      "rule LuckyBoon"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Artemis.lua:478",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "SorcerySpeedBoon",
+     "used_by": [
+      "rule TimeStopLastStandBoon"
+     ],
+     "loot_tables": [
+      "HermesUpgrade.Traits"
+     ],
+     "defined_at": "TraitData_Hermes.lua:370",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "SprintShieldBoon",
+     "used_by": [
+      "rule TimeStopLastStandBoon"
+     ],
+     "loot_tables": [
+      "HermesUpgrade.Traits"
+     ],
+     "defined_at": "TraitData_Hermes.lua:491",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "SuitHexAspect",
+     "used_by": [
+      "rule SpellMoonBeamTrait"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Aspect.lua:4894",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "TimedCritVulnerabilityBoon",
+     "used_by": [
+      "rule LuckyBoon"
+     ],
+     "loot_tables": [],
+     "defined_at": "TraitData_Artemis.lua:336",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    },
+    {
+     "subject": "TimedKillBuffBoon",
+     "used_by": [
+      "rule TimeStopLastStandBoon"
+     ],
+     "loot_tables": [
+      "HermesUpgrade.Traits"
+     ],
+     "defined_at": "TraitData_Hermes.lua:420",
+     "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+    }
+   ],
+   "hand_check": "All 37 cited lines re-read: each is the trait's entry definition (`Name = {`) in a TraitData_*.lua file, so every name is a real trait, not a typo or a stale name. Five were also read in context: the cited definitions (TraitData_Hermes.lua LuckyBoon, TraitData_Dionysus.lua CastLobBoon, TraitData_Chaos.lua ChaosLastStandBlessing, TraitData_Hades.lua HadesCastProjectileBoon, TraitData_Aspect.lua SuitHexAspect). All come from sources outside the 9 god loot tables: Hermes's loot table, Chaos blessings (LootData.TrialUpgrade), and Artemis, Hades, Dionysus and weapon-aspect traits."
+  }
+ }
+}

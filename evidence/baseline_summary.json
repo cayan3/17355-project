@@ -1,0 +1,66 @@
+{
+ "analysis": {
+  "checks": 240000,
+  "disagree": 0,
+  "false_offer": 0,
+  "false_block": 0,
+  "boons_with_disagreements": 0,
+  "boons": 160
+ },
+ "dump": {
+  "checks": 240000,
+  "disagree": 18156,
+  "false_offer": 18156,
+  "false_block": 0,
+  "boons_with_disagreements": 41,
+  "boons": 160
+ },
+ "differing_formulas": 48,
+ "worst_dump_boons": [
+  {
+   "boon": "ElementalDamageBoon",
+   "checks": 1500,
+   "disagree": 571,
+   "false_offer": 571,
+   "false_block": 0,
+   "dump": "(~Banned(ElementalDamageBoon) & CurrentRun.Hero.Elements.Earth >= 2)",
+   "analysis": "(~Banned(ElementalDamageBoon) & (PathTrue(GameState.WorldUpgradesAdded.WorldUpgradeElementalBoons) & PathFalse(CurrentRun.CurrentRoom.TextLinesRecord.HermesFirstPickUp)) & CurrentRun.Hero.Elements.Earth >= 2)"
+  },
+  {
+   "boon": "ElementalBaseDamageBoon",
+   "checks": 1500,
+   "disagree": 528,
+   "false_offer": 528,
+   "false_block": 0,
+   "dump": "(~Banned(ElementalBaseDamageBoon) & CurrentRun.Hero.Elements.Fire >= 2)",
+   "analysis": "(~Banned(ElementalBaseDamageBoon) & (PathTrue(GameState.WorldUpgradesAdded.WorldUpgradeElementalBoons) & PathFalse(CurrentRun.CurrentRoom.TextLinesRecord.HermesFirstPickUp)) & CurrentRun.Hero.Elements.Fire >= 2)"
+  },
+  {
+   "boon": "ElementalDodgeBoon",
+   "checks": 1500,
+   "disagree": 526,
+   "false_offer": 526,
+   "false_block": 0,
+   "dump": "(~Banned(ElementalDodgeBoon) & CurrentRun.Hero.Elements.Air >= 2)",
+   "analysis": "(~Banned(ElementalDodgeBoon) & (PathTrue(GameState.WorldUpgradesAdded.WorldUpgradeElementalBoons) & PathFalse(CurrentRun.CurrentRoom.TextLinesRecord.HermesFirstPickUp)) & CurrentRun.Hero.Elements.Air >= 2)"
+  },
+  {
+   "boon": "ElementalHealthBoon",
+   "checks": 1500,
+   "disagree": 517,
+   "false_offer": 517,
+   "false_block": 0,
+   "dump": "(~Banned(ElementalHealthBoon) & CurrentRun.Hero.Elements.Water >= 2)",
+   "analysis": "(~Banned(ElementalHealthBoon) & (PathTrue(GameState.WorldUpgradesAdded.WorldUpgradeElementalBoons) & PathFalse(CurrentRun.CurrentRoom.TextLinesRecord.HermesFirstPickUp)) & CurrentRun.Hero.Elements.Water >= 2)"
+  },
+  {
+   "boon": "ElementalRallyBoon",
+   "checks": 1500,
+   "disagree": 510,
+   "false_offer": 510,
+   "false_block": 0,
+   "dump": "(~Banned(ElementalRallyBoon) & CurrentRun.Hero.Elements.Fire >= 2)",
+   "analysis": "(~Banned(ElementalRallyBoon) & (PathTrue(GameState.WorldUpgradesAdded.WorldUpgradeElementalBoons) & PathFalse(CurrentRun.CurrentRoom.TextLinesRecord.HermesFirstPickUp)) & CurrentRun.Hero.Elements.Fire >= 2)"
+  }
+ ]
+}

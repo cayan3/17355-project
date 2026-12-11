@@ -1,0 +1,67 @@
+[
+ {
+  "seed": 17355,
+  "states": 1500,
+  "checks": 349500,
+  "disagreements": 0,
+  "formulas_seen_both_outcomes": 233,
+  "formulas_checked": 233,
+  "mutant_pathfalse_disagreements": 502,
+  "dump_boons_wrong": 41,
+  "dump_checks_wrong": 18156,
+  "dump_checks": 240000,
+  "dump_false_blocks": 0
+ },
+ {
+  "seed": 1,
+  "states": 1500,
+  "checks": 349500,
+  "disagreements": 0,
+  "formulas_seen_both_outcomes": 233,
+  "formulas_checked": 233,
+  "mutant_pathfalse_disagreements": 550,
+  "dump_boons_wrong": 41,
+  "dump_checks_wrong": 19175,
+  "dump_checks": 240000,
+  "dump_false_blocks": 0
+ },
+ {
+  "seed": 2,
+  "states": 1500,
+  "checks": 349500,
+  "disagreements": 0,
+  "formulas_seen_both_outcomes": 233,
+  "formulas_checked": 233,
+  "mutant_pathfalse_disagreements": 516,
+  "dump_boons_wrong": 41,
+  "dump_checks_wrong": 18678,
+  "dump_checks": 240000,
+  "dump_false_blocks": 0
+ },
+ {
+  "seed": 3,
+  "states": 1500,
+  "checks": 349500,
+  "disagreements": 0,
+  "formulas_seen_both_outcomes": 233,
+  "formulas_checked": 233,
+  "mutant_pathfalse_disagreements": 492,
+  "dump_boons_wrong": 41,
+  "dump_checks_wrong": 18768,
+  "dump_checks": 240000,
+  "dump_false_blocks": 0
+ },
+ {
+  "seed": 4,
+  "states": 1500,
+  "checks": 349500,
+  "disagreements": 0,
+  "formulas_seen_both_outcomes": 233,
+  "formulas_checked": 233,
+  "mutant_pathfalse_disagreements": 543,
+  "dump_boons_wrong": 41,
+  "dump_checks_wrong": 18412,
+  "dump_checks": 240000,
+  "dump_false_blocks": 0
+ }
+]

@@ -1,0 +1,193 @@
+{
+ "stores": {
+  "TraitData": {
+   "missing_parents": [],
+   "entries": 163,
+   "fields": 14050
+  },
+  "LootData": {
+   "missing_parents": [],
+   "entries": 9,
+   "fields": 27241
+  }
+ },
+ "total_fields": 41291,
+ "differences": [],
+ "stub_artifacts": [
+  {
+   "store": "TraitData",
+   "entry": "ElementalBaseDamageBoon",
+   "field": "CustomRarityColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "TraitData",
+   "entry": "ElementalDamageBoon",
+   "field": "CustomRarityColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "TraitData",
+   "entry": "ElementalDamageCapBoon",
+   "field": "CustomRarityColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "TraitData",
+   "entry": "ElementalDamageFloorBoon",
+   "field": "CustomRarityColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "TraitData",
+   "entry": "ElementalDodgeBoon",
+   "field": "CustomRarityColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "TraitData",
+   "entry": "ElementalHealthBoon",
+   "field": "CustomRarityColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "TraitData",
+   "entry": "ElementalOlympianDamageBoon",
+   "field": "CustomRarityColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "TraitData",
+   "entry": "ElementalRallyBoon",
+   "field": "CustomRarityColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "TraitData",
+   "entry": "ElementalRarityUpgradeBoon",
+   "field": "CustomRarityColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "LootData",
+   "entry": "AphroditeUpgrade",
+   "field": "NameplateSpeakerNameColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "LootData",
+   "entry": "AphroditeUpgrade",
+   "field": "NarrativeTextColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "LootData",
+   "entry": "AresUpgrade",
+   "field": "NameplateSpeakerNameColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "LootData",
+   "entry": "AresUpgrade",
+   "field": "NarrativeTextColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "LootData",
+   "entry": "DemeterUpgrade",
+   "field": "NameplateSpeakerNameColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "LootData",
+   "entry": "DemeterUpgrade",
+   "field": "NarrativeTextColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "LootData",
+   "entry": "HephaestusUpgrade",
+   "field": "NameplateSpeakerNameColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "LootData",
+   "entry": "HephaestusUpgrade",
+   "field": "NarrativeTextColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "LootData",
+   "entry": "HeraUpgrade",
+   "field": "NameplateSpeakerNameColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "LootData",
+   "entry": "HeraUpgrade",
+   "field": "NarrativeTextColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "LootData",
+   "entry": "HestiaUpgrade",
+   "field": "NameplateSpeakerNameColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "LootData",
+   "entry": "HestiaUpgrade",
+   "field": "NarrativeTextColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "LootData",
+   "entry": "PoseidonUpgrade",
+   "field": "NameplateSpeakerNameColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "LootData",
+   "entry": "PoseidonUpgrade",
+   "field": "NarrativeTextColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "LootData",
+   "entry": "ZeusUpgrade",
+   "field": "NameplateSpeakerNameColor",
+   "mine": "$proxy",
+   "game": "{}"
+  },
+  {
+   "store": "LootData",
+   "entry": "ZeusUpgrade",
+   "field": "NarrativeTextColor",
+   "mine": "$proxy",
+   "game": "{}"
+  }
+ ]
+}

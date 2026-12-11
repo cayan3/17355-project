@@ -1,0 +1,48 @@
+{
+ "boons": 163,
+ "eligible_checked_boons": 160,
+ "prereq_checked_boons": 73,
+ "opaque_boons": [
+  "BoonDecayBoon",
+  "BoonGrowthBoon",
+  "GoodStuffBoon"
+ ],
+ "states": 1500,
+ "checks": 349500,
+ "disagreements": 0,
+ "formulas_seen_both_outcomes": 233,
+ "formulas_checked": 233,
+ "game_errors": [
+  {
+   "boon": "BoonDecayBoon",
+   "error": "RequirementsLogic.lua:119: undefined global read: CallFunctionName",
+   "fn": "IsTraitEligible",
+   "state": 0
+  },
+  {
+   "boon": "BoonGrowthBoon",
+   "error": "RequirementsLogic.lua:119: undefined global read: CallFunctionName",
+   "fn": "IsTraitEligible",
+   "state": 0
+  },
+  {
+   "boon": "GoodStuffBoon",
+   "error": "RequirementsLogic.lua:119: undefined global read: CallFunctionName",
+   "fn": "IsTraitEligible",
+   "state": 0
+  },
+  {
+   "boon": "BoonDecayBoon",
+   "error": "RequirementsLogic.lua:119: undefined global read: CallFunctionName",
+   "fn": "IsTraitEligible",
+   "state": 1
+  },
+  {
+   "boon": "BoonGrowthBoon",
+   "error": "RequirementsLogic.lua:119: undefined global read: CallFunctionName",
+   "fn": "IsTraitEligible",
+   "state": 1
+  }
+ ],
+ "mutant_pathfalse_as_not_pathtrue_disagreements": 502
+}
